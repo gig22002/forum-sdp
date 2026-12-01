@@ -77,17 +77,17 @@ def ProcessJSON(_json, _map):
                 f.write("\t\t\t\tofficials\n") #write officials header
                 ofI = 1 #official index
                 for off in item["Officials"]:
-                    f.write("\t\t\t\t\t"+DataToPUGLine("official", f"ct-{town.lower()}-official-{ofI}", off)+"\n")
+                    f.write("\t\t\t\t\t"+DataToPUGLine("official", f"ct-{k.lower()}-{town.lower()}-official-{ofI}", off)+"\n")
                     ofI += 1
 
                 #district parsing (sample)
                 f.write("\t\t\t\tdistricts\n") #write districts header
-                distTag = f"(district id=\"ct-{town.lower()}-district-1\" name=\"sample-district\" title=\"Sample Council District\" status=\"sample\")"
+                distTag = f"(district id=\"ct-{k.lower()}-{town.lower()}-district-1\" name=\"sample-district\" title=\"Sample Council District\" status=\"sample\")"
                 f.write("\t\t\t\t\t"+distTag+"\n")
 
                 #election parsing (sample)
                 f.write("\t\t\t\telections\n") #write electrons header
-                elecTag = f"(election id=\"ct-{town.lower()}-election-1\" name=\"sample-election\" title=\"Sample Election District\" status=\"sample\")"
+                elecTag = f"(election id=\"ct-{k.lower()}-{town.lower()}-election-1\" name=\"sample-election\" title=\"Sample Election District\" status=\"sample\")"
                 f.write("\t\t\t\t\t"+elecTag+"\n")
 
                 townI += 1
