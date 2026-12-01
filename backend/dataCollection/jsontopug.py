@@ -71,7 +71,7 @@ def ProcessJSON(_json, _map):
                 f.write("\t\t\t"+town.lower()+"\n") #write town
                 #construct town tag
                 townTag = f"(municipality place id=\"ct-{k.lower()}-municipality-{townI}\" name=\"{town}\" population=\"12345\" status=\"sample\""
-                f.write("\t\t\t"+townTag+"\n")
+                f.write("\t\t\t\t"+townTag+"\n")
                 
                 #officials parsing
                 f.write("\t\t\t\tofficials\n") #write officials header
