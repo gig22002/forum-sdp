@@ -4,7 +4,7 @@ civic
 			bethel
 				(municipality place id="ct-fairfield-municipality-1" name="Bethel" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-bethel-official-1" name="Daniel Carter" title="First Selectman" phone="(203) 794-8501" email address="firstselectman@bethel-ct.gov")
+					(official id="ct-fairfield-bethel-official-1" name="Daniel Carter" title="First Selectman" phone="(203) 794-8501" email address="firstselectman@bethel-ct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-bethel-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -12,7 +12,7 @@ civic
 			bridgeport
 				(municipality place id="ct-fairfield-municipality-2" name="Bridgeport" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-bridgeport-official-1" name="Joseph P. Ganim" title="Mayor" phone="(203) 576-7201" email address="mayor@bridgeportct.gov")
+					(official id="ct-fairfield-bridgeport-official-1" name="Joseph P. Ganim" title="Mayor" phone="(203) 576-7201" email address="mayor@bridgeportct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-bridgeport-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -20,7 +20,7 @@ civic
 			brookfield
 				(municipality place id="ct-fairfield-municipality-3" name="Brookfield" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-brookfield-official-1" name="Stephen Dunn" title="First Selectman" phone="(203) 775-7301" email address="sdunn@brookfieldct.gov")
+					(official id="ct-fairfield-brookfield-official-1" name="Stephen Dunn" title="First Selectman" phone="(203) 775-7301" email address="sdunn@brookfieldct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-brookfield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -28,8 +28,8 @@ civic
 			danbury
 				(municipality place id="ct-fairfield-municipality-4" name="Danbury" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-danbury-official-1" name="Roberto Alves" title="Mayor" phone="(203) 797-4511" email address="r.alves@danbury-ct.gov")
-					(official id="ct-fairfield-danbury-official-2" name="Taylor O'Brien" title="Chief of Staff" phone="(203) 797-4511" email address="t.obrien@danbury-ct.gov")
+					(official id="ct-fairfield-danbury-official-1" name="Roberto Alves" title="Mayor" phone="(203) 797-4511" email address="r.alves@danbury-ct.gov" status="sample")
+					(official id="ct-fairfield-danbury-official-2" name="Taylor O'Brien" title="Chief of Staff" phone="(203) 797-4511" email address="t.obrien@danbury-ct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-danbury-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -37,7 +37,7 @@ civic
 			darien
 				(municipality place id="ct-fairfield-municipality-5" name="Darien" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-darien-official-1" name="Jon Zagrodzky" title="First Selectman" phone="(203) 656-7338" email address="jzagrodzky@darienct.gov")
+					(official id="ct-fairfield-darien-official-1" name="Jon Zagrodzky" title="First Selectman" phone="(203) 656-7338" email address="jzagrodzky@darienct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-darien-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -45,7 +45,7 @@ civic
 			easton
 				(municipality place id="ct-fairfield-municipality-6" name="Easton" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-easton-official-1" name="Dan Lent" title="First Selectman" phone="(203) 268-6291" email address="dlent@eastonct.gov")
+					(official id="ct-fairfield-easton-official-1" name="Dan Lent" title="First Selectman" phone="(203) 268-6291" email address="dlent@eastonct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-easton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -53,7 +53,7 @@ civic
 			fairfield
 				(municipality place id="ct-fairfield-municipality-7" name="Fairfield" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-fairfield-official-1" name="Christine Vitale" title="First Selectperson" phone="(203) 256-3030" email address="firstselectperson@fairfieldct.org")
+					(official id="ct-fairfield-fairfield-official-1" name="Christine Vitale" title="First Selectperson" phone="(203) 256-3030" email address="firstselectperson@fairfieldct.org" status="sample")
 				districts
 					(district id="ct-fairfield-fairfield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -61,7 +61,7 @@ civic
 			greenwich
 				(municipality place id="ct-fairfield-municipality-8" name="Greenwich" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-greenwich-official-1" name="Fred Camillo" title="First Selectman" phone="(203) 622-7710" email address="Fred.Camillo@greenwichct.gov")
+					(official id="ct-fairfield-greenwich-official-1" name="Fred Camillo" title="First Selectman" phone="(203) 622-7710" email address="Fred.Camillo@greenwichct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-greenwich-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -69,7 +69,7 @@ civic
 			monroe
 				(municipality place id="ct-fairfield-municipality-9" name="Monroe" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-monroe-official-1" name="Terry Rooney" title="First Selectman" phone="(203) 452-2821" email address="FirstSelectman@monroect.gov")
+					(official id="ct-fairfield-monroe-official-1" name="Terry Rooney" title="First Selectman" phone="(203) 452-2821" email address="FirstSelectman@monroect.gov" status="sample")
 				districts
 					(district id="ct-fairfield-monroe-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -77,7 +77,7 @@ civic
 			new canaan
 				(municipality place id="ct-fairfield-municipality-10" name="New Canaan" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-new canaan-official-1" name="Dionna Carlson" title="First Selectman" phone="(203) 594-3000" email address="Dionna.Carlson@newcanaanct.gov")
+					(official id="ct-fairfield-new canaan-official-1" name="Dionna Carlson" title="First Selectman" phone="(203) 594-3000" email address="Dionna.Carlson@newcanaanct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-new canaan-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -85,7 +85,7 @@ civic
 			new fairfield
 				(municipality place id="ct-fairfield-municipality-11" name="New Fairfield" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-new fairfield-official-1" name="Pat Del Monaco" title="First Selectman" phone="(203) 312-5600" email address="pdelmonaco@newfairfieldct.gov")
+					(official id="ct-fairfield-new fairfield-official-1" name="Pat Del Monaco" title="First Selectman" phone="(203) 312-5600" email address="pdelmonaco@newfairfieldct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-new fairfield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -93,7 +93,7 @@ civic
 			newtown
 				(municipality place id="ct-fairfield-municipality-12" name="Newtown" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-newtown-official-1" name="Bruce Walczak" title="First Selectman" phone="(203) 270-4201" email address="bruce.walczak@newtown-ct.gov")
+					(official id="ct-fairfield-newtown-official-1" name="Bruce Walczak" title="First Selectman" phone="(203) 270-4201" email address="bruce.walczak@newtown-ct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-newtown-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -101,7 +101,7 @@ civic
 			norwalk
 				(municipality place id="ct-fairfield-municipality-13" name="Norwalk" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-norwalk-official-1" name="Barbara Smyth" title="Mayor" phone="(203) 854-7701" email address="bsmyth@norwalkct.gov")
+					(official id="ct-fairfield-norwalk-official-1" name="Barbara Smyth" title="Mayor" phone="(203) 854-7701" email address="bsmyth@norwalkct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-norwalk-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -109,7 +109,7 @@ civic
 			redding
 				(municipality place id="ct-fairfield-municipality-14" name="Redding" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-redding-official-1" name="Julia Pemberton" title="First Selectwoman" phone="(203) 938-2002" email address="jpemberton@reddingct.gov")
+					(official id="ct-fairfield-redding-official-1" name="Julia Pemberton" title="First Selectwoman" phone="(203) 938-2002" email address="jpemberton@reddingct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-redding-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -117,7 +117,7 @@ civic
 			ridgefield
 				(municipality place id="ct-fairfield-municipality-15" name="Ridgefield" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-ridgefield-official-1" name="Rudolph P. Marconi" title="First Selectperson" phone="(203) 431-2774" email address="torfirstselectperson@ridgefieldct.gov")
+					(official id="ct-fairfield-ridgefield-official-1" name="Rudolph P. Marconi" title="First Selectperson" phone="(203) 431-2774" email address="torfirstselectperson@ridgefieldct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-ridgefield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -125,7 +125,7 @@ civic
 			shelton
 				(municipality place id="ct-fairfield-municipality-16" name="Shelton" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-shelton-official-1" name="Mark A. Lauretti" title="Mayor" phone="(203) 924-1555" email address="shelton01@cityofshelton.org")
+					(official id="ct-fairfield-shelton-official-1" name="Mark A. Lauretti" title="Mayor" phone="(203) 924-1555" email address="shelton01@cityofshelton.org" status="sample")
 				districts
 					(district id="ct-fairfield-shelton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -133,7 +133,7 @@ civic
 			sherman
 				(municipality place id="ct-fairfield-municipality-17" name="Sherman" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-sherman-official-1" name="Donald T. Lowe" title="First Selectman" phone="(860) 355-1139" email address="dlowe@shermanct.gov")
+					(official id="ct-fairfield-sherman-official-1" name="Donald T. Lowe" title="First Selectman" phone="(860) 355-1139" email address="dlowe@shermanct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-sherman-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -141,7 +141,7 @@ civic
 			stamford
 				(municipality place id="ct-fairfield-municipality-18" name="Stamford" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-stamford-official-1" name="Caroline Simmons" title="Mayor" phone="(203) 977-5088" email address="mayorsoffice@stamfordct.gov")
+					(official id="ct-fairfield-stamford-official-1" name="Caroline Simmons" title="Mayor" phone="(203) 977-5088" email address="mayorsoffice@stamfordct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-stamford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -149,7 +149,7 @@ civic
 			stratford
 				(municipality place id="ct-fairfield-municipality-19" name="Stratford" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-stratford-official-1" name="David Chess" title="Mayor" phone="(203) 385-4001" email address="mayor@townofstratford.com")
+					(official id="ct-fairfield-stratford-official-1" name="David Chess" title="Mayor" phone="(203) 385-4001" email address="mayor@townofstratford.com" status="sample")
 				districts
 					(district id="ct-fairfield-stratford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -157,7 +157,7 @@ civic
 			trumbull
 				(municipality place id="ct-fairfield-municipality-20" name="Trumbull" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-trumbull-official-1" name="Vicki A. Tesoro" title="First Selectman" phone="(203) 452-5007" email address="firstselectman@trumbull-ct.gov")
+					(official id="ct-fairfield-trumbull-official-1" name="Vicki A. Tesoro" title="First Selectman" phone="(203) 452-5007" email address="firstselectman@trumbull-ct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-trumbull-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -165,8 +165,8 @@ civic
 			weston
 				(municipality place id="ct-fairfield-municipality-21" name="Weston" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-weston-official-1" name="Samantha Nestor" title="First Selectwoman" phone="(203) 222-2656" email address="snestor@westonct.gov")
-					(official id="ct-fairfield-weston-official-2" name="Karl Kilduff" title="Town Administrator" phone="(203) 222-2677" email address="kkilduff@westonct.gov")
+					(official id="ct-fairfield-weston-official-1" name="Samantha Nestor" title="First Selectwoman" phone="(203) 222-2656" email address="snestor@westonct.gov" status="sample")
+					(official id="ct-fairfield-weston-official-2" name="Karl Kilduff" title="Town Administrator" phone="(203) 222-2677" email address="kkilduff@westonct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-weston-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -174,7 +174,7 @@ civic
 			westport
 				(municipality place id="ct-fairfield-municipality-22" name="Westport" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-westport-official-1" name="Jennifer Tooker" title="First Selectwoman" phone="(203) 341-1111" email address="Selectwoman@westportct.gov")
+					(official id="ct-fairfield-westport-official-1" name="Jennifer Tooker" title="First Selectwoman" phone="(203) 341-1111" email address="Selectwoman@westportct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-westport-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -182,7 +182,7 @@ civic
 			wilton
 				(municipality place id="ct-fairfield-municipality-23" name="Wilton" population="12345" status="sample"
 				officials
-					(official id="ct-fairfield-wilton-official-1" name="Toni Boucher" title="First Selectman" phone="(203) 563-0100" email address="toni.boucher@wiltonct.gov")
+					(official id="ct-fairfield-wilton-official-1" name="Toni Boucher" title="First Selectman" phone="(203) 563-0100" email address="toni.boucher@wiltonct.gov" status="sample")
 				districts
 					(district id="ct-fairfield-wilton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -191,8 +191,8 @@ civic
 			avon
 				(municipality place id="ct-hartford-municipality-1" name="Avon" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-avon-official-1" name="Grace Tiezzi" title="Assistant To The Town Manager" phone="(860) 409-4300" email address="gtiezzi@avonct.gov")
-					(official id="ct-hartford-avon-official-2" name="Brandon Robertson" title="Town Manager" phone="(860) 409-4300" email address="brobertson@avonct.gov")
+					(official id="ct-hartford-avon-official-1" name="Grace Tiezzi" title="Assistant To The Town Manager" phone="(860) 409-4300" email address="gtiezzi@avonct.gov" status="sample")
+					(official id="ct-hartford-avon-official-2" name="Brandon Robertson" title="Town Manager" phone="(860) 409-4300" email address="brobertson@avonct.gov" status="sample")
 				districts
 					(district id="ct-hartford-avon-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -200,8 +200,8 @@ civic
 			berlin
 				(municipality place id="ct-hartford-municipality-2" name="Berlin" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-berlin-official-1" name="Ryan Curley" title="Town Manager" phone="(860) 828-7003" email address="rcurley@berlinct.gov")
-					(official id="ct-hartford-berlin-official-2" name="Mark Kaczynski" title="Mayor" phone="(860) 828-7002" email address="mkaczynski@berlinct.gov")
+					(official id="ct-hartford-berlin-official-1" name="Ryan Curley" title="Town Manager" phone="(860) 828-7003" email address="rcurley@berlinct.gov" status="sample")
+					(official id="ct-hartford-berlin-official-2" name="Mark Kaczynski" title="Mayor" phone="(860) 828-7002" email address="mkaczynski@berlinct.gov" status="sample")
 				districts
 					(district id="ct-hartford-berlin-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -209,8 +209,8 @@ civic
 			bloomfield
 				(municipality place id="ct-hartford-municipality-3" name="Bloomfield" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-bloomfield-official-1" name="Alvin Schwapp" title="Town Manager" phone="(860) 769-3504" email address="aschwapp@bloomfieldct.gov")
-					(official id="ct-hartford-bloomfield-official-2" name="Anthony Harrington" title="Mayor" phone="(860) 769-3504" email address="aharrington@bloomfieldct.gov")
+					(official id="ct-hartford-bloomfield-official-1" name="Alvin Schwapp" title="Town Manager" phone="(860) 769-3504" email address="aschwapp@bloomfieldct.gov" status="sample")
+					(official id="ct-hartford-bloomfield-official-2" name="Anthony Harrington" title="Mayor" phone="(860) 769-3504" email address="aharrington@bloomfieldct.gov" status="sample")
 				districts
 					(district id="ct-hartford-bloomfield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -218,7 +218,7 @@ civic
 			bristol
 				(municipality place id="ct-hartford-municipality-4" name="Bristol" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-bristol-official-1" name="Ellen Zoppo-Sassu" title="Mayor" phone="(860) 584-6250" email address="Ellenzoppo@bristolct.gov")
+					(official id="ct-hartford-bristol-official-1" name="Ellen Zoppo-Sassu" title="Mayor" phone="(860) 584-6250" email address="Ellenzoppo@bristolct.gov" status="sample")
 				districts
 					(district id="ct-hartford-bristol-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -226,7 +226,7 @@ civic
 			burlington
 				(municipality place id="ct-hartford-municipality-5" name="Burlington" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-burlington-official-1" name="Douglas Thompson" title="First Selectman" phone="(860) 673-6789" email address="selectmensoffice@burlingtonct.gov")
+					(official id="ct-hartford-burlington-official-1" name="Douglas Thompson" title="First Selectman" phone="(860) 673-6789" email address="selectmensoffice@burlingtonct.gov" status="sample")
 				districts
 					(district id="ct-hartford-burlington-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -234,8 +234,8 @@ civic
 			canton
 				(municipality place id="ct-hartford-municipality-6" name="Canton" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-canton-official-1" name="Mark Penney" title="Chief Administrative officer" phone="(860) 693-7870" email address="mpenney@townofcantonct.org")
-					(official id="ct-hartford-canton-official-2" name="Kevin Witkos" title="First Selectman" phone="(860) 693-7847" email address="kwitkos@townofcantonct.org")
+					(official id="ct-hartford-canton-official-1" name="Mark Penney" title="Chief Administrative officer" phone="(860) 693-7870" email address="mpenney@townofcantonct.org" status="sample")
+					(official id="ct-hartford-canton-official-2" name="Kevin Witkos" title="First Selectman" phone="(860) 693-7847" email address="kwitkos@townofcantonct.org" status="sample")
 				districts
 					(district id="ct-hartford-canton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -243,7 +243,7 @@ civic
 			east granby
 				(municipality place id="ct-hartford-municipality-7" name="East Granby" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-east granby-official-1" name="Jason Hayes" title="First Selectman" phone="(860) 653-2576" email address="jasonh@egtownhall.com")
+					(official id="ct-hartford-east granby-official-1" name="Jason Hayes" title="First Selectman" phone="(860) 653-2576" email address="jasonh@egtownhall.com" status="sample")
 				districts
 					(district id="ct-hartford-east granby-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -251,7 +251,7 @@ civic
 			east hartford
 				(municipality place id="ct-hartford-municipality-8" name="East Hartford" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-east hartford-official-1" name="Connor Martin" title="Mayor" phone="(860) 291-7201" email address="cmartin@easthartfordct.gov")
+					(official id="ct-hartford-east hartford-official-1" name="Connor Martin" title="Mayor" phone="(860) 291-7201" email address="cmartin@easthartfordct.gov" status="sample")
 				districts
 					(district id="ct-hartford-east hartford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -259,7 +259,7 @@ civic
 			east windsor
 				(municipality place id="ct-hartford-municipality-9" name="East Windsor" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-east windsor-official-1" name="Jason Bowsza" title="First Selectman" phone="(860) 623-8122" email address="jbowsza@eastwindsor-ct.gov")
+					(official id="ct-hartford-east windsor-official-1" name="Jason Bowsza" title="First Selectman" phone="(860) 623-8122" email address="jbowsza@eastwindsor-ct.gov" status="sample")
 				districts
 					(district id="ct-hartford-east windsor-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -267,8 +267,8 @@ civic
 			enfield
 				(municipality place id="ct-hartford-municipality-10" name="Enfield" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-enfield-official-1" name="Gary Evans" title="Acting Town Manager" phone="(860) 253-6352" email address="Gevans@enfield.org")
-					(official id="ct-hartford-enfield-official-2" name="Gina Cekala" title="Mayor" phone="(860) 214-7826" email address="gcekala@enfield.org")
+					(official id="ct-hartford-enfield-official-1" name="Gary Evans" title="Acting Town Manager" phone="(860) 253-6352" email address="Gevans@enfield.org" status="sample")
+					(official id="ct-hartford-enfield-official-2" name="Gina Cekala" title="Mayor" phone="(860) 214-7826" email address="gcekala@enfield.org" status="sample")
 				districts
 					(district id="ct-hartford-enfield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -276,8 +276,8 @@ civic
 			farmington
 				(municipality place id="ct-hartford-municipality-11" name="Farmington" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-farmington-official-1" name="Brian FX Connolly" title="Chairman Town Council" phone="(860) 675-2350" email address="connollyb@farmington-ct.org")
-					(official id="ct-hartford-farmington-official-2" name="Kathleen A. Blonski" title="Town Manager" phone="(860) 675-2350" email address="blonskik@farmington-ct.org")
+					(official id="ct-hartford-farmington-official-1" name="Brian FX Connolly" title="Chairman Town Council" phone="(860) 675-2350" email address="connollyb@farmington-ct.org" status="sample")
+					(official id="ct-hartford-farmington-official-2" name="Kathleen A. Blonski" title="Town Manager" phone="(860) 675-2350" email address="blonskik@farmington-ct.org" status="sample")
 				districts
 					(district id="ct-hartford-farmington-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -285,8 +285,8 @@ civic
 			glastonbury
 				(municipality place id="ct-hartford-municipality-12" name="Glastonbury" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-glastonbury-official-1" name="Thomas Gullotta" title="Chairman Town Council" phone="(860) 652-7500" email address="thomas.gullotta@glastonbury-ct.gov")
-					(official id="ct-hartford-glastonbury-official-2" name="Jonathan Luiz" title="Town Manager" phone="(860) 652-7500" email address="jonathan.luiz@glastonbury-ct.gov")
+					(official id="ct-hartford-glastonbury-official-1" name="Thomas Gullotta" title="Chairman Town Council" phone="(860) 652-7500" email address="thomas.gullotta@glastonbury-ct.gov" status="sample")
+					(official id="ct-hartford-glastonbury-official-2" name="Jonathan Luiz" title="Town Manager" phone="(860) 652-7500" email address="jonathan.luiz@glastonbury-ct.gov" status="sample")
 				districts
 					(district id="ct-hartford-glastonbury-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -294,8 +294,8 @@ civic
 			granby
 				(municipality place id="ct-hartford-municipality-13" name="Granby" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-granby-official-1" name="Mark Fiorentino" title="First Selectman" phone="(860) 844-5300" email address="mfiorentino@granby-ct.gov")
-					(official id="ct-hartford-granby-official-2" name="Mike Walsh" title="Town Manager" phone="(860) 844-5300" email address="mwalsh@granby-ct.gov")
+					(official id="ct-hartford-granby-official-1" name="Mark Fiorentino" title="First Selectman" phone="(860) 844-5300" email address="mfiorentino@granby-ct.gov" status="sample")
+					(official id="ct-hartford-granby-official-2" name="Mike Walsh" title="Town Manager" phone="(860) 844-5300" email address="mwalsh@granby-ct.gov" status="sample")
 				districts
 					(district id="ct-hartford-granby-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -303,8 +303,8 @@ civic
 			hartford
 				(municipality place id="ct-hartford-municipality-14" name="Hartford" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-hartford-official-1" name="Arunan Arulampalam" title="Mayor" phone="(860) 757-9500" email address="arunan.arulampalam@hartford.gov")
-					(official id="ct-hartford-hartford-official-2" name="James Woulfe" title="Chief of Staff" phone="(860)-929-2565" email address="James.Woulfe@hartford.gov")
+					(official id="ct-hartford-hartford-official-1" name="Arunan Arulampalam" title="Mayor" phone="(860) 757-9500" email address="arunan.arulampalam@hartford.gov" status="sample")
+					(official id="ct-hartford-hartford-official-2" name="James Woulfe" title="Chief of Staff" phone="(860)-929-2565" email address="James.Woulfe@hartford.gov" status="sample")
 				districts
 					(district id="ct-hartford-hartford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -312,7 +312,7 @@ civic
 			hartland
 				(municipality place id="ct-hartford-municipality-15" name="Hartland" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-hartland-official-1" name="Magi Winslow" title="First Selectman" phone="(860) 653-6800" email address="selectmen@hartlandct.org")
+					(official id="ct-hartford-hartland-official-1" name="Magi Winslow" title="First Selectman" phone="(860) 653-6800" email address="selectmen@hartlandct.org" status="sample")
 				districts
 					(district id="ct-hartford-hartland-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -320,8 +320,8 @@ civic
 			manchester
 				(municipality place id="ct-hartford-municipality-16" name="Manchester" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-manchester-official-1" name="Steve Stephanou" title="Town Manager" phone="(860) 647-3123" email address="sstephanou@manchesterct.gov")
-					(official id="ct-hartford-manchester-official-2" name="Jay Moran" title="Mayor" phone="(860) 643-2181" email address="jmoran@manchesterct.gov")
+					(official id="ct-hartford-manchester-official-1" name="Steve Stephanou" title="Town Manager" phone="(860) 647-3123" email address="sstephanou@manchesterct.gov" status="sample")
+					(official id="ct-hartford-manchester-official-2" name="Jay Moran" title="Mayor" phone="(860) 643-2181" email address="jmoran@manchesterct.gov" status="sample")
 				districts
 					(district id="ct-hartford-manchester-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -329,7 +329,7 @@ civic
 			marlborough
 				(municipality place id="ct-hartford-municipality-17" name="Marlborough" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-marlborough-official-1" name="David Porter" title="Town Manager" phone="(860) 295-6204" email address="CEO@marlboroughct.gov")
+					(official id="ct-hartford-marlborough-official-1" name="David Porter" title="Town Manager" phone="(860) 295-6204" email address="CEO@marlboroughct.gov" status="sample")
 				districts
 					(district id="ct-hartford-marlborough-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -337,7 +337,7 @@ civic
 			new britain
 				(municipality place id="ct-hartford-municipality-18" name="New Britain" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-new britain-official-1" name="Robert "Boby" Sanches" title="Mayor" phone="(860) 826-3404" email address="Mayor@NewBritainCT.gov")
+					(official id="ct-hartford-new britain-official-1" name="Robert "Boby" Sanches" title="Mayor" phone="(860) 826-3404" email address="Mayor@NewBritainCT.gov" status="sample")
 				districts
 					(district id="ct-hartford-new britain-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -345,8 +345,8 @@ civic
 			newington
 				(municipality place id="ct-hartford-municipality-19" name="Newington" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-newington-official-1" name="Lauren Rhines" title="Acting Town Manager" phone="(860) 665-8510" email address="lrhines@newingtonct.gov")
-					(official id="ct-hartford-newington-official-2" name="Jon Trister" title="Mayor" phone="(860) 665-8500" email address="jtrister@newingtonct.gov")
+					(official id="ct-hartford-newington-official-1" name="Lauren Rhines" title="Acting Town Manager" phone="(860) 665-8510" email address="lrhines@newingtonct.gov" status="sample")
+					(official id="ct-hartford-newington-official-2" name="Jon Trister" title="Mayor" phone="(860) 665-8500" email address="jtrister@newingtonct.gov" status="sample")
 				districts
 					(district id="ct-hartford-newington-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -354,8 +354,8 @@ civic
 			plainville
 				(municipality place id="ct-hartford-municipality-20" name="Plainville" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-plainville-official-1" name="Katherine M. Pugliese" title="Chairwoman Town Council" phone="(860) 793-0221" email address="katpug01@gmail.com")
-					(official id="ct-hartford-plainville-official-2" name="Michael Paulhus" title="Town Manager" phone="(860) 793-0221" email address="paulhus@plainville-ct.gov")
+					(official id="ct-hartford-plainville-official-1" name="Katherine M. Pugliese" title="Chairwoman Town Council" phone="(860) 793-0221" email address="katpug01@gmail.com" status="sample")
+					(official id="ct-hartford-plainville-official-2" name="Michael Paulhus" title="Town Manager" phone="(860) 793-0221" email address="paulhus@plainville-ct.gov" status="sample")
 				districts
 					(district id="ct-hartford-plainville-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -363,8 +363,8 @@ civic
 			rocky hill
 				(municipality place id="ct-hartford-municipality-21" name="Rocky Hill" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-rocky hill-official-1" name="Ray Carpentino" title="Town Manager" phone="(860) 258-2700" email address="Townmanager@rockyhillct.gov")
-					(official id="ct-hartford-rocky hill-official-2" name="Allan Smith" title="Mayor" phone="(860) 258-2700" email address="Asmith@rockyhillct.gov")
+					(official id="ct-hartford-rocky hill-official-1" name="Ray Carpentino" title="Town Manager" phone="(860) 258-2700" email address="Townmanager@rockyhillct.gov" status="sample")
+					(official id="ct-hartford-rocky hill-official-2" name="Allan Smith" title="Mayor" phone="(860) 258-2700" email address="Asmith@rockyhillct.gov" status="sample")
 				districts
 					(district id="ct-hartford-rocky hill-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -372,8 +372,8 @@ civic
 			simsbury
 				(municipality place id="ct-hartford-municipality-22" name="Simsbury" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-simsbury-official-1" name="Wendy Mackstutis" title="First Selectman" phone="(860) 658-3231" email address="wmackstutis@simsbury-ct.gov")
-					(official id="ct-hartford-simsbury-official-2" name="Marc S. Nelson" title="Town Manager" phone="(860)-658-3230" email address="Marcnelson@simsbury-ct.gov")
+					(official id="ct-hartford-simsbury-official-1" name="Wendy Mackstutis" title="First Selectman" phone="(860) 658-3231" email address="wmackstutis@simsbury-ct.gov" status="sample")
+					(official id="ct-hartford-simsbury-official-2" name="Marc S. Nelson" title="Town Manager" phone="(860)-658-3230" email address="Marcnelson@simsbury-ct.gov" status="sample")
 				districts
 					(district id="ct-hartford-simsbury-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -381,8 +381,8 @@ civic
 			south windsor
 				(municipality place id="ct-hartford-municipality-23" name="South Windsor" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-south windsor-official-1" name="Craig Zimmerman" title="Mayor" phone="(860) 644-2511" email address="Craig.Zimmerman@southwindsor-ct.gov")
-					(official id="ct-hartford-south windsor-official-2" name="Michael Maniscalco" title="Town Manager" phone="(860) 644-2511" email address="michael.maniscalco@southwindsor-ct.gov")
+					(official id="ct-hartford-south windsor-official-1" name="Craig Zimmerman" title="Mayor" phone="(860) 644-2511" email address="Craig.Zimmerman@southwindsor-ct.gov" status="sample")
+					(official id="ct-hartford-south windsor-official-2" name="Michael Maniscalco" title="Town Manager" phone="(860) 644-2511" email address="michael.maniscalco@southwindsor-ct.gov" status="sample")
 				districts
 					(district id="ct-hartford-south windsor-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -390,8 +390,8 @@ civic
 			southington
 				(municipality place id="ct-hartford-municipality-24" name="Southington" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-southington-official-1" name="Paul Chaplinsky" title="Chairman Town Council" phone="(860) 276-6211" email address="pchaplinsky@southington.org")
-					(official id="ct-hartford-southington-official-2" name="Alex Ricciardone" title="Town Manager" phone="(860) 276-6200" email address="ricciardonea@southington.org")
+					(official id="ct-hartford-southington-official-1" name="Paul Chaplinsky" title="Chairman Town Council" phone="(860) 276-6211" email address="pchaplinsky@southington.org" status="sample")
+					(official id="ct-hartford-southington-official-2" name="Alex Ricciardone" title="Town Manager" phone="(860) 276-6200" email address="ricciardonea@southington.org" status="sample")
 				districts
 					(district id="ct-hartford-southington-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -399,7 +399,7 @@ civic
 			suffield
 				(municipality place id="ct-hartford-municipality-25" name="Suffield" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-suffield-official-1" name="Colin Moll" title="First Selectman" phone="(860) 668-3838" email address="cmoll@suffieldct.gov")
+					(official id="ct-hartford-suffield-official-1" name="Colin Moll" title="First Selectman" phone="(860) 668-3838" email address="cmoll@suffieldct.gov" status="sample")
 				districts
 					(district id="ct-hartford-suffield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -407,8 +407,8 @@ civic
 			west hartford
 				(municipality place id="ct-hartford-municipality-26" name="West Hartford" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-west hartford-official-1" name="Shari Cantor" title="Mayor" phone="(860) 561-7445" email address="Mayor@westhartfordct.gov")
-					(official id="ct-hartford-west hartford-official-2" name="Rick Ledwith" title="Town Manager" phone="(860) 561-7440" email address="townmanager@westhartfordct.gov")
+					(official id="ct-hartford-west hartford-official-1" name="Shari Cantor" title="Mayor" phone="(860) 561-7445" email address="Mayor@westhartfordct.gov" status="sample")
+					(official id="ct-hartford-west hartford-official-2" name="Rick Ledwith" title="Town Manager" phone="(860) 561-7440" email address="townmanager@westhartfordct.gov" status="sample")
 				districts
 					(district id="ct-hartford-west hartford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -416,8 +416,8 @@ civic
 			wethersfield
 				(municipality place id="ct-hartford-municipality-27" name="Wethersfield" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-wethersfield-official-1" name="Ken Lesser" title="Mayor" phone="(860) 721-2801" email address="Ken.lesser@wethersfieldct.gov")
-					(official id="ct-hartford-wethersfield-official-2" name="Fred Presley" title="Town Manager" phone="(860) 721-2801" email address="fred.presley@wethersfieldct.gov")
+					(official id="ct-hartford-wethersfield-official-1" name="Ken Lesser" title="Mayor" phone="(860) 721-2801" email address="Ken.lesser@wethersfieldct.gov" status="sample")
+					(official id="ct-hartford-wethersfield-official-2" name="Fred Presley" title="Town Manager" phone="(860) 721-2801" email address="fred.presley@wethersfieldct.gov" status="sample")
 				districts
 					(district id="ct-hartford-wethersfield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -425,8 +425,8 @@ civic
 			windsor
 				(municipality place id="ct-hartford-municipality-28" name="Windsor" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-windsor-official-1" name="Nuchette Black-Burke" title="Mayor" phone="(860) 285-1800" email address="black-burke@windsorcouncil.com")
-					(official id="ct-hartford-windsor-official-2" name="Peter P. Souza" title="Town Manager" phone="(860) 285-1800" email address="souza@townofwindsorct.com")
+					(official id="ct-hartford-windsor-official-1" name="Nuchette Black-Burke" title="Mayor" phone="(860) 285-1800" email address="black-burke@windsorcouncil.com" status="sample")
+					(official id="ct-hartford-windsor-official-2" name="Peter P. Souza" title="Town Manager" phone="(860) 285-1800" email address="souza@townofwindsorct.com" status="sample")
 				districts
 					(district id="ct-hartford-windsor-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -434,7 +434,7 @@ civic
 			windsor locks
 				(municipality place id="ct-hartford-municipality-29" name="Windsor Locks" population="12345" status="sample"
 				officials
-					(official id="ct-hartford-windsor locks-official-1" name="Jon Savino" title="First Selectman" phone="(860) 627-1444" email address="jsavino@wlocks.com")
+					(official id="ct-hartford-windsor locks-official-1" name="Jon Savino" title="First Selectman" phone="(860) 627-1444" email address="jsavino@wlocks.com" status="sample")
 				districts
 					(district id="ct-hartford-windsor locks-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -443,7 +443,7 @@ civic
 			barkhamsted
 				(municipality place id="ct-litchfield-municipality-1" name="Barkhamsted" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-barkhamsted-official-1" name="Meaghan Cook" title="First Selectman" phone="(860) 379-8285" email address="mcook@barkhamsted.us")
+					(official id="ct-litchfield-barkhamsted-official-1" name="Meaghan Cook" title="First Selectman" phone="(860) 379-8285" email address="mcook@barkhamsted.us" status="sample")
 				districts
 					(district id="ct-litchfield-barkhamsted-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -451,8 +451,8 @@ civic
 			bethlehem
 				(municipality place id="ct-litchfield-municipality-2" name="Bethlehem" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-bethlehem-official-1" name="Ray Butkus" title="First Selectman" phone="(203) 266-7677 ext. 200" email address="rbutkus@bethlehemct.org")
-					(official id="ct-litchfield-bethlehem-official-2" name="Ken Smith" title="Town Financial Administrator" phone="(203) 266-7510 ext. 203" email address="ksmith@bethlehemct.org")
+					(official id="ct-litchfield-bethlehem-official-1" name="Ray Butkus" title="First Selectman" phone="(203) 266-7677 ext. 200" email address="rbutkus@bethlehemct.org" status="sample")
+					(official id="ct-litchfield-bethlehem-official-2" name="Ken Smith" title="Town Financial Administrator" phone="(203) 266-7510 ext. 203" email address="ksmith@bethlehemct.org" status="sample")
 				districts
 					(district id="ct-litchfield-bethlehem-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -460,7 +460,7 @@ civic
 			bridgewater
 				(municipality place id="ct-litchfield-municipality-3" name="Bridgewater" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-bridgewater-official-1" name="Eric Gsell" title="First Selectman" phone="(860) 354-5250" email address="firstselectman@bridgewater-ct.gov")
+					(official id="ct-litchfield-bridgewater-official-1" name="Eric Gsell" title="First Selectman" phone="(860) 354-5250" email address="firstselectman@bridgewater-ct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-bridgewater-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -468,7 +468,7 @@ civic
 			canaan
 				(municipality place id="ct-litchfield-municipality-4" name="Canaan" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-canaan-official-1" name="David Barger" title="First Selectman" phone="(860) 824-0707" email address="firstselectman@canaanfallsvillage.org")
+					(official id="ct-litchfield-canaan-official-1" name="David Barger" title="First Selectman" phone="(860) 824-0707" email address="firstselectman@canaanfallsvillage.org" status="sample")
 				districts
 					(district id="ct-litchfield-canaan-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -476,7 +476,7 @@ civic
 			colebrook
 				(municipality place id="ct-litchfield-municipality-5" name="Colebrook" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-colebrook-official-1" name="Bradley Bremer" title="First Selectman" phone="(860) 379-3359" email address="bbremer@colebrooktownhall.org")
+					(official id="ct-litchfield-colebrook-official-1" name="Bradley Bremer" title="First Selectman" phone="(860) 379-3359" email address="bbremer@colebrooktownhall.org" status="sample")
 				districts
 					(district id="ct-litchfield-colebrook-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -484,7 +484,7 @@ civic
 			cornwall
 				(municipality place id="ct-litchfield-municipality-6" name="Cornwall" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-cornwall-official-1" name="Gordon M. Ridgway" title="First Selectman" phone="(860) 672-4959" email address="Selectmen@cornwallct.gov")
+					(official id="ct-litchfield-cornwall-official-1" name="Gordon M. Ridgway" title="First Selectman" phone="(860) 672-4959" email address="Selectmen@cornwallct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-cornwall-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -492,7 +492,7 @@ civic
 			goshen
 				(municipality place id="ct-litchfield-municipality-7" name="Goshen" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-goshen-official-1" name="Seth Breakell" title="First Selectman" phone="(860) 491-2308" email address="1stselectman@goshenct.gov")
+					(official id="ct-litchfield-goshen-official-1" name="Seth Breakell" title="First Selectman" phone="(860) 491-2308" email address="1stselectman@goshenct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-goshen-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -500,7 +500,7 @@ civic
 			harwinton
 				(municipality place id="ct-litchfield-municipality-8" name="Harwinton" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-harwinton-official-1" name="Michael R. Criss" title="First Selectman" phone="(860) 485-9051" email address="mcriss@harwinton.us")
+					(official id="ct-litchfield-harwinton-official-1" name="Michael R. Criss" title="First Selectman" phone="(860) 485-9051" email address="mcriss@harwinton.us" status="sample")
 				districts
 					(district id="ct-litchfield-harwinton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -508,7 +508,7 @@ civic
 			kent
 				(municipality place id="ct-litchfield-municipality-9" name="Kent" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-kent-official-1" name="Eric Epstein" title="First Selectman" phone="(860) 927-4627" email address="firstselectman@townofkentct.gov")
+					(official id="ct-litchfield-kent-official-1" name="Eric Epstein" title="First Selectman" phone="(860) 927-4627" email address="firstselectman@townofkentct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-kent-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -516,7 +516,7 @@ civic
 			litchfield
 				(municipality place id="ct-litchfield-municipality-10" name="Litchfield" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-litchfield-official-1" name="Denise L Raap" title="First Selectman" phone="(860) 567-7550" email address="1stselectman@townoflitchfieldct.gov")
+					(official id="ct-litchfield-litchfield-official-1" name="Denise L Raap" title="First Selectman" phone="(860) 567-7550" email address="1stselectman@townoflitchfieldct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-litchfield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -524,7 +524,7 @@ civic
 			morris
 				(municipality place id="ct-litchfield-municipality-11" name="Morris" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-morris-official-1" name="Thomas Weik" title="First Selectman" phone="(860) 567-7430" email address="1stselectman@morrisct.gov")
+					(official id="ct-litchfield-morris-official-1" name="Thomas Weik" title="First Selectman" phone="(860) 567-7430" email address="1stselectman@morrisct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-morris-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -532,7 +532,7 @@ civic
 			new hartford
 				(municipality place id="ct-litchfield-municipality-12" name="New Hartford" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-new hartford-official-1" name="Daniel V. Jerram" title="First Selectman" phone="(860) 379-3389" email address="djerram@newhartfordct.gov")
+					(official id="ct-litchfield-new hartford-official-1" name="Daniel V. Jerram" title="First Selectman" phone="(860) 379-3389" email address="djerram@newhartfordct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-new hartford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -540,7 +540,7 @@ civic
 			new milford
 				(municipality place id="ct-litchfield-municipality-13" name="New Milford" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-new milford-official-1" name="Pete Bass" title="Mayor" phone="(860) 355-6010" email address="mayor@newmilfordct.gov")
+					(official id="ct-litchfield-new milford-official-1" name="Pete Bass" title="Mayor" phone="(860) 355-6010" email address="mayor@newmilfordct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-new milford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -548,7 +548,7 @@ civic
 			norfolk
 				(municipality place id="ct-litchfield-municipality-14" name="Norfolk" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-norfolk-official-1" name="Henry Tirrell" title="First Selectman" phone="(860) 542-5829" email address="Htirrell@norfolkct.org")
+					(official id="ct-litchfield-norfolk-official-1" name="Henry Tirrell" title="First Selectman" phone="(860) 542-5829" email address="Htirrell@norfolkct.org" status="sample")
 				districts
 					(district id="ct-litchfield-norfolk-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -556,7 +556,7 @@ civic
 			north canaan
 				(municipality place id="ct-litchfield-municipality-15" name="North Canaan" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-north canaan-official-1" name="Jesse Bunce" title="First Selectman" phone="(860) 824-7313" email address="selectman@northcanaan.org")
+					(official id="ct-litchfield-north canaan-official-1" name="Jesse Bunce" title="First Selectman" phone="(860) 824-7313" email address="selectman@northcanaan.org" status="sample")
 				districts
 					(district id="ct-litchfield-north canaan-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -564,7 +564,7 @@ civic
 			plymouth
 				(municipality place id="ct-litchfield-municipality-16" name="Plymouth" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-plymouth-official-1" name="David Sekorski" title="Mayor" phone="(860) 585-4002" email address="mayor@plymouthct.us")
+					(official id="ct-litchfield-plymouth-official-1" name="David Sekorski" title="Mayor" phone="(860) 585-4002" email address="mayor@plymouthct.us" status="sample")
 				districts
 					(district id="ct-litchfield-plymouth-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -572,7 +572,7 @@ civic
 			roxbury
 				(municipality place id="ct-litchfield-municipality-17" name="Roxbury" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-roxbury-official-1" name="Patrick Roy" title="First Selectman" phone="(860) 354-9938" email address="proy@roxburyct.com")
+					(official id="ct-litchfield-roxbury-official-1" name="Patrick Roy" title="First Selectman" phone="(860) 354-9938" email address="proy@roxburyct.com" status="sample")
 				districts
 					(district id="ct-litchfield-roxbury-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -580,7 +580,7 @@ civic
 			salisbury
 				(municipality place id="ct-litchfield-municipality-18" name="Salisbury" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-salisbury-official-1" name="Curtis G. Rand" title="First Selectman" phone="(860) 435-5170" email address="crand@salisburyct.us")
+					(official id="ct-litchfield-salisbury-official-1" name="Curtis G. Rand" title="First Selectman" phone="(860) 435-5170" email address="crand@salisburyct.us" status="sample")
 				districts
 					(district id="ct-litchfield-salisbury-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -588,7 +588,7 @@ civic
 			sharon
 				(municipality place id="ct-litchfield-municipality-19" name="Sharon" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-sharon-official-1" name="Casey Flanagan" title="First Selectman" phone="(860) 364-5789" email address="1stselectman@sharonct.gov")
+					(official id="ct-litchfield-sharon-official-1" name="Casey Flanagan" title="First Selectman" phone="(860) 364-5789" email address="1stselectman@sharonct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-sharon-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -596,7 +596,7 @@ civic
 			thomaston
 				(municipality place id="ct-litchfield-municipality-20" name="Thomaston" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-thomaston-official-1" name="Rich Sileo" title="First Selectman" phone="(860) 283-4421" email address="rsileo@thomastonct.gov")
+					(official id="ct-litchfield-thomaston-official-1" name="Rich Sileo" title="First Selectman" phone="(860) 283-4421" email address="rsileo@thomastonct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-thomaston-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -604,7 +604,7 @@ civic
 			torrington
 				(municipality place id="ct-litchfield-municipality-21" name="Torrington" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-torrington-official-1" name="Molly Spino" title="Mayor" phone="(860) 489-2228" email address="molly_spino@torringtonct.org")
+					(official id="ct-litchfield-torrington-official-1" name="Molly Spino" title="Mayor" phone="(860) 489-2228" email address="molly_spino@torringtonct.org" status="sample")
 				districts
 					(district id="ct-litchfield-torrington-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -612,7 +612,7 @@ civic
 			warren
 				(municipality place id="ct-litchfield-municipality-22" name="Warren" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-warren-official-1" name="Gregory Lacava" title="First Selectman" phone="(860) 868-7881" email address="selectman@warrenct.gov")
+					(official id="ct-litchfield-warren-official-1" name="Gregory Lacava" title="First Selectman" phone="(860) 868-7881" email address="selectman@warrenct.gov" status="sample")
 				districts
 					(district id="ct-litchfield-warren-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -620,7 +620,7 @@ civic
 			washington
 				(municipality place id="ct-litchfield-municipality-23" name="Washington" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-washington-official-1" name="Jim L. Brinton" title="First Selectman" phone="(860) 868-2259" email address="jbrinton@washingtonct.org")
+					(official id="ct-litchfield-washington-official-1" name="Jim L. Brinton" title="First Selectman" phone="(860) 868-2259" email address="jbrinton@washingtonct.org" status="sample")
 				districts
 					(district id="ct-litchfield-washington-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -628,7 +628,7 @@ civic
 			watertown
 				(municipality place id="ct-litchfield-municipality-24" name="Watertown" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-watertown-official-1" name="Mark A. Raimo" title="Town Manager" phone="(860) 945-5255" email address="raimo@watertownct.org")
+					(official id="ct-litchfield-watertown-official-1" name="Mark A. Raimo" title="Town Manager" phone="(860) 945-5255" email address="raimo@watertownct.org" status="sample")
 				districts
 					(district id="ct-litchfield-watertown-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -636,8 +636,8 @@ civic
 			winchester
 				(municipality place id="ct-litchfield-municipality-25" name="Winchester" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-winchester-official-1" name="Paul Harrington" title="Town Manager" phone="(860) 379-2713" email address="pharrington@townofwinchester.org")
-					(official id="ct-litchfield-winchester-official-2" name="Todd Arcelaschi" title="Mayor" phone="(860) 379-2713" email address="tarcelaschi@townofwinchester.org")
+					(official id="ct-litchfield-winchester-official-1" name="Paul Harrington" title="Town Manager" phone="(860) 379-2713" email address="pharrington@townofwinchester.org" status="sample")
+					(official id="ct-litchfield-winchester-official-2" name="Todd Arcelaschi" title="Mayor" phone="(860) 379-2713" email address="tarcelaschi@townofwinchester.org" status="sample")
 				districts
 					(district id="ct-litchfield-winchester-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -645,7 +645,7 @@ civic
 			woodbury
 				(municipality place id="ct-litchfield-municipality-26" name="Woodbury" population="12345" status="sample"
 				officials
-					(official id="ct-litchfield-woodbury-official-1" name="Paul Zulpa" title="First Selectman" phone="(203) 263-2141" email address="pzulpa@woodburyct.org")
+					(official id="ct-litchfield-woodbury-official-1" name="Paul Zulpa" title="First Selectman" phone="(203) 263-2141" email address="pzulpa@woodburyct.org" status="sample")
 				districts
 					(district id="ct-litchfield-woodbury-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -654,7 +654,7 @@ civic
 			chester
 				(municipality place id="ct-middlesex-municipality-1" name="Chester" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-chester-official-1" name="Cindy Lignar" title="First Selectwoman" phone="(860) 526-0013" email address="FirstSelectman@chesterct.org")
+					(official id="ct-middlesex-chester-official-1" name="Cindy Lignar" title="First Selectwoman" phone="(860) 526-0013" email address="FirstSelectman@chesterct.org" status="sample")
 				districts
 					(district id="ct-middlesex-chester-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -662,8 +662,8 @@ civic
 			clinton
 				(municipality place id="ct-middlesex-municipality-2" name="Clinton" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-clinton-official-1" name="Carrie Allen" title="Chairman" phone="(860) 669-9333" email address="towncouncil@clintonct.gov")
-					(official id="ct-middlesex-clinton-official-2" name="Michelle Benivegna" title="Town Manager" phone="(860) 669-9333" email address="mbenivegna@clintonct.gov")
+					(official id="ct-middlesex-clinton-official-1" name="Carrie Allen" title="Chairman" phone="(860) 669-9333" email address="towncouncil@clintonct.gov" status="sample")
+					(official id="ct-middlesex-clinton-official-2" name="Michelle Benivegna" title="Town Manager" phone="(860) 669-9333" email address="mbenivegna@clintonct.gov" status="sample")
 				districts
 					(district id="ct-middlesex-clinton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -671,8 +671,8 @@ civic
 			cromwell
 				(municipality place id="ct-middlesex-municipality-3" name="Cromwell" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-cromwell-official-1" name="James Demetriades" title="Mayor" phone="(860) 632-3410" email address="jdemetriades@cromwellct.gov")
-					(official id="ct-middlesex-cromwell-official-2" name="Anthony J. Salvatore" title="Town Manager" phone="(860) 632-3412" email address="townmanager@cromwellct.gov")
+					(official id="ct-middlesex-cromwell-official-1" name="James Demetriades" title="Mayor" phone="(860) 632-3410" email address="jdemetriades@cromwellct.gov" status="sample")
+					(official id="ct-middlesex-cromwell-official-2" name="Anthony J. Salvatore" title="Town Manager" phone="(860) 632-3412" email address="townmanager@cromwellct.gov" status="sample")
 				districts
 					(district id="ct-middlesex-cromwell-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -680,7 +680,7 @@ civic
 			deep river
 				(municipality place id="ct-middlesex-municipality-4" name="Deep River" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-deep river-official-1" name="Carol Doak-Jones" title="First Selectman" phone="(860) 526-6020" email address="firstselectman@deepriverct.us")
+					(official id="ct-middlesex-deep river-official-1" name="Carol Doak-Jones" title="First Selectman" phone="(860) 526-6020" email address="firstselectman@deepriverct.us" status="sample")
 				districts
 					(district id="ct-middlesex-deep river-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -688,7 +688,7 @@ civic
 			durham
 				(municipality place id="ct-middlesex-municipality-5" name="Durham" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-durham-official-1" name="Brendan Rea" title="First Selectman" phone="(860) 349-3625" email address="brea@townofdurhamct.org")
+					(official id="ct-middlesex-durham-official-1" name="Brendan Rea" title="First Selectman" phone="(860) 349-3625" email address="brea@townofdurhamct.org" status="sample")
 				districts
 					(district id="ct-middlesex-durham-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -696,7 +696,7 @@ civic
 			east haddam
 				(municipality place id="ct-middlesex-municipality-6" name="East Haddam" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-east haddam-official-1" name="Todd Gelston" title="First Selectman" phone="(860) 873-5020" email address="Todd.Gelston@easthaddam.org")
+					(official id="ct-middlesex-east haddam-official-1" name="Todd Gelston" title="First Selectman" phone="(860) 873-5020" email address="Todd.Gelston@easthaddam.org" status="sample")
 				districts
 					(district id="ct-middlesex-east haddam-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -704,8 +704,8 @@ civic
 			east hampton
 				(municipality place id="ct-middlesex-municipality-7" name="East Hampton" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-east hampton-official-1" name="Dean Markham" title="Chairperson" phone="(860) 267-4468" email address="dmarkham@easthamptonct.gov")
-					(official id="ct-middlesex-east hampton-official-2" name="David Cox" title="Town Manager" phone="(860) 267-4468" email address="dcox@easthamptonct.gov")
+					(official id="ct-middlesex-east hampton-official-1" name="Dean Markham" title="Chairperson" phone="(860) 267-4468" email address="dmarkham@easthamptonct.gov" status="sample")
+					(official id="ct-middlesex-east hampton-official-2" name="David Cox" title="Town Manager" phone="(860) 267-4468" email address="dcox@easthamptonct.gov" status="sample")
 				districts
 					(district id="ct-middlesex-east hampton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -713,7 +713,7 @@ civic
 			essex
 				(municipality place id="ct-middlesex-municipality-8" name="Essex" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-essex-official-1" name="Norman Needleman" title="First Selectman" phone="(860) 767-4340" email address="nneedleman@essexct.gov")
+					(official id="ct-middlesex-essex-official-1" name="Norman Needleman" title="First Selectman" phone="(860) 767-4340" email address="nneedleman@essexct.gov" status="sample")
 				districts
 					(district id="ct-middlesex-essex-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -721,7 +721,7 @@ civic
 			haddam
 				(municipality place id="ct-middlesex-municipality-9" name="Haddam" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-haddam-official-1" name="Sean Donlan" title="First Selectman" phone="(860) 345-8531" email address="selectman@haddam.org")
+					(official id="ct-middlesex-haddam-official-1" name="Sean Donlan" title="First Selectman" phone="(860) 345-8531" email address="selectman@haddam.org" status="sample")
 				districts
 					(district id="ct-middlesex-haddam-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -729,7 +729,7 @@ civic
 			killingworth
 				(municipality place id="ct-middlesex-municipality-10" name="Killingworth" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-killingworth-official-1" name="Eric Donavon Couture" title="First Selectman" phone="(860) 663-1765" email address="firstselectman@townofkillingworth.com")
+					(official id="ct-middlesex-killingworth-official-1" name="Eric Donavon Couture" title="First Selectman" phone="(860) 663-1765" email address="firstselectman@townofkillingworth.com" status="sample")
 				districts
 					(district id="ct-middlesex-killingworth-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -737,7 +737,7 @@ civic
 			middlefield
 				(municipality place id="ct-middlesex-municipality-11" name="Middlefield" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-middlefield-official-1" name="Robert C. Yamartino" title="First Selectman" phone="(860) 349-7114" email address="ryamartino@middlefieldct.org")
+					(official id="ct-middlesex-middlefield-official-1" name="Robert C. Yamartino" title="First Selectman" phone="(860) 349-7114" email address="ryamartino@middlefieldct.org" status="sample")
 				districts
 					(district id="ct-middlesex-middlefield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -745,7 +745,7 @@ civic
 			middletown
 				(municipality place id="ct-middlesex-municipality-12" name="Middletown" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-middletown-official-1" name="Eugene Nocera" title="Mayor" phone="(860) 344-3401" email address="mayor@MiddletownCT.gov")
+					(official id="ct-middlesex-middletown-official-1" name="Eugene Nocera" title="Mayor" phone="(860) 344-3401" email address="mayor@MiddletownCT.gov" status="sample")
 				districts
 					(district id="ct-middlesex-middletown-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -753,7 +753,7 @@ civic
 			old saybrook
 				(municipality place id="ct-middlesex-municipality-13" name="Old Saybrook" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-old saybrook-official-1" name="Carl P. Fortuna, Jr." title="First Selectman" phone="(860) 395-3123" email address="Carl.Fortuna@OldSaybrookCT.gov")
+					(official id="ct-middlesex-old saybrook-official-1" name="Carl P. Fortuna, Jr." title="First Selectman" phone="(860) 395-3123" email address="Carl.Fortuna@OldSaybrookCT.gov" status="sample")
 				districts
 					(district id="ct-middlesex-old saybrook-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -761,7 +761,7 @@ civic
 			portland
 				(municipality place id="ct-middlesex-municipality-14" name="Portland" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-portland-official-1" name="Michael A. Pelton" title="First Selectman" phone="(860) 342-6715" email address="mpelton@portlandct.org")
+					(official id="ct-middlesex-portland-official-1" name="Michael A. Pelton" title="First Selectman" phone="(860) 342-6715" email address="mpelton@portlandct.org" status="sample")
 				districts
 					(district id="ct-middlesex-portland-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -769,7 +769,7 @@ civic
 			westbrook
 				(municipality place id="ct-middlesex-municipality-15" name="Westbrook" population="12345" status="sample"
 				officials
-					(official id="ct-middlesex-westbrook-official-1" name="John Hall" title="First Selectman" phone="(860) 399-3040" email address="jhall@westbrookct.us")
+					(official id="ct-middlesex-westbrook-official-1" name="John Hall" title="First Selectman" phone="(860) 399-3040" email address="jhall@westbrookct.us" status="sample")
 				districts
 					(district id="ct-middlesex-westbrook-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -778,7 +778,7 @@ civic
 			ansonia
 				(municipality place id="ct-new haven-municipality-1" name="Ansonia" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-ansonia-official-1" name="Frank Tyszka" title="Mayor" phone="(203) 736-5900" email address="ftyszka@ansoniact.gov")
+					(official id="ct-new haven-ansonia-official-1" name="Frank Tyszka" title="Mayor" phone="(203) 736-5900" email address="ftyszka@ansoniact.gov" status="sample")
 				districts
 					(district id="ct-new haven-ansonia-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -786,7 +786,7 @@ civic
 			beacon falls
 				(municipality place id="ct-new haven-municipality-2" name="Beacon Falls" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-beacon falls-official-1" name="Gerard F. Smith" title="First Selectman" phone="(203) 729-4340" email address="gsmith@beaconfallsct.org")
+					(official id="ct-new haven-beacon falls-official-1" name="Gerard F. Smith" title="First Selectman" phone="(203) 729-4340" email address="gsmith@beaconfallsct.org" status="sample")
 				districts
 					(district id="ct-new haven-beacon falls-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -794,7 +794,7 @@ civic
 			bethany
 				(municipality place id="ct-new haven-municipality-3" name="Bethany" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-bethany-official-1" name="Carol Goldberg" title="First Selectman" phone="(203) 393-2100" email address="cgoldberg@bethany-ct.com")
+					(official id="ct-new haven-bethany-official-1" name="Carol Goldberg" title="First Selectman" phone="(203) 393-2100" email address="cgoldberg@bethany-ct.com" status="sample")
 				districts
 					(district id="ct-new haven-bethany-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -802,7 +802,7 @@ civic
 			branford
 				(municipality place id="ct-new haven-municipality-4" name="Branford" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-branford-official-1" name="Joshua Brooks" title="First Selectman" phone="(203) 488-8394" email address="jbrooks@branford-ct.gov")
+					(official id="ct-new haven-branford-official-1" name="Joshua Brooks" title="First Selectman" phone="(203) 488-8394" email address="jbrooks@branford-ct.gov" status="sample")
 				districts
 					(district id="ct-new haven-branford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -810,8 +810,8 @@ civic
 			cheshire
 				(municipality place id="ct-new haven-municipality-5" name="Cheshire" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-cheshire-official-1" name="Peter Talbot" title="Chairman" phone="(203) 271-6660" email address="petertalbot@cheshirect.gov")
-					(official id="ct-new haven-cheshire-official-2" name="Sean M. Kimball" title="Town Manager" phone="(203) 271-6660" email address="skimball@cheshirect.gov")
+					(official id="ct-new haven-cheshire-official-1" name="Peter Talbot" title="Chairman" phone="(203) 271-6660" email address="petertalbot@cheshirect.gov" status="sample")
+					(official id="ct-new haven-cheshire-official-2" name="Sean M. Kimball" title="Town Manager" phone="(203) 271-6660" email address="skimball@cheshirect.gov" status="sample")
 				districts
 					(district id="ct-new haven-cheshire-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -819,7 +819,7 @@ civic
 			derby
 				(municipality place id="ct-new haven-municipality-6" name="Derby" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-derby-official-1" name="Joe Dimartino" title="Mayor" phone="(203) 736-1450" email address="joedimartino@derbyct.gov")
+					(official id="ct-new haven-derby-official-1" name="Joe Dimartino" title="Mayor" phone="(203) 736-1450" email address="joedimartino@derbyct.gov" status="sample")
 				districts
 					(district id="ct-new haven-derby-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -827,7 +827,7 @@ civic
 			east haven
 				(municipality place id="ct-new haven-municipality-7" name="East Haven" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-east haven-official-1" name="Joseph A. Carfora" title="Mayor" phone="(203) 468-3204" email address="mayorsoffice@easthaven-ct.gov")
+					(official id="ct-new haven-east haven-official-1" name="Joseph A. Carfora" title="Mayor" phone="(203) 468-3204" email address="mayorsoffice@easthaven-ct.gov" status="sample")
 				districts
 					(district id="ct-new haven-east haven-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -835,7 +835,7 @@ civic
 			guilford
 				(municipality place id="ct-new haven-municipality-8" name="Guilford" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-guilford-official-1" name="Matthew T Hoey III" title="First Selectman" phone="(203) 453-8015" email address="hoeym@ci.guilford.ct.us")
+					(official id="ct-new haven-guilford-official-1" name="Matthew T Hoey III" title="First Selectman" phone="(203) 453-8015" email address="hoeym@ci.guilford.ct.us" status="sample")
 				districts
 					(district id="ct-new haven-guilford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -843,7 +843,7 @@ civic
 			hamden
 				(municipality place id="ct-new haven-municipality-9" name="Hamden" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-hamden-official-1" name="Adam Sendroff" title="Mayor" phone="(203) 287-7100" email address="asendroff@hamden.com")
+					(official id="ct-new haven-hamden-official-1" name="Adam Sendroff" title="Mayor" phone="(203) 287-7100" email address="asendroff@hamden.com" status="sample")
 				districts
 					(district id="ct-new haven-hamden-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -851,7 +851,7 @@ civic
 			madison
 				(municipality place id="ct-new haven-municipality-10" name="Madison" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-madison-official-1" name="Peggy Lyons" title="First Selectwoman" phone="(203) 245-5602" email address="lyonsp@madisonct.org")
+					(official id="ct-new haven-madison-official-1" name="Peggy Lyons" title="First Selectwoman" phone="(203) 245-5602" email address="lyonsp@madisonct.org" status="sample")
 				districts
 					(district id="ct-new haven-madison-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -859,8 +859,8 @@ civic
 			meriden
 				(municipality place id="ct-new haven-municipality-11" name="Meriden" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-meriden-official-1" name="Brian Daniels" title="City Manager" phone="(203) 630-4123" email address="bdaniels@meridenct.gov")
-					(official id="ct-new haven-meriden-official-2" name="Kevin M. Scarpati" title="Mayor" phone="(203) 630-4123" email address="kscarpati@meridenct.gov")
+					(official id="ct-new haven-meriden-official-1" name="Brian Daniels" title="City Manager" phone="(203) 630-4123" email address="bdaniels@meridenct.gov" status="sample")
+					(official id="ct-new haven-meriden-official-2" name="Kevin M. Scarpati" title="Mayor" phone="(203) 630-4123" email address="kscarpati@meridenct.gov" status="sample")
 				districts
 					(district id="ct-new haven-meriden-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -868,7 +868,7 @@ civic
 			middlebury
 				(municipality place id="ct-new haven-municipality-12" name="Middlebury" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-middlebury-official-1" name="Jennifer Mahr" title="First Selectwoman" phone="(203) 758-2439" email address="jmahr@middleburyct.gov")
+					(official id="ct-new haven-middlebury-official-1" name="Jennifer Mahr" title="First Selectwoman" phone="(203) 758-2439" email address="jmahr@middleburyct.gov" status="sample")
 				districts
 					(district id="ct-new haven-middlebury-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -876,7 +876,7 @@ civic
 			milford
 				(municipality place id="ct-new haven-municipality-13" name="Milford" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-milford-official-1" name="Richard S,ith" title="Mayor" phone="(203) 783-3201" email address="mayor@milfordct.gov")
+					(official id="ct-new haven-milford-official-1" name="Richard S,ith" title="Mayor" phone="(203) 783-3201" email address="mayor@milfordct.gov" status="sample")
 				districts
 					(district id="ct-new haven-milford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -884,7 +884,7 @@ civic
 			naugatuck
 				(municipality place id="ct-new haven-municipality-14" name="Naugatuck" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-naugatuck-official-1" name="N Warren "Pete" Hess" title="Mayor" phone="(203) 720-7009" email address="nwhess@naugatuck-ct.gov")
+					(official id="ct-new haven-naugatuck-official-1" name="N Warren "Pete" Hess" title="Mayor" phone="(203) 720-7009" email address="nwhess@naugatuck-ct.gov" status="sample")
 				districts
 					(district id="ct-new haven-naugatuck-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -892,7 +892,7 @@ civic
 			new haven
 				(municipality place id="ct-new haven-municipality-15" name="New Haven" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-new haven-official-1" name="Justin M. Elicker" title="Mayor" phone="(203) 946-8200" email address="jelicker@newhavenct.gov")
+					(official id="ct-new haven-new haven-official-1" name="Justin M. Elicker" title="Mayor" phone="(203) 946-8200" email address="jelicker@newhavenct.gov" status="sample")
 				districts
 					(district id="ct-new haven-new haven-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -900,8 +900,8 @@ civic
 			north branford
 				(municipality place id="ct-new haven-municipality-16" name="North Branford" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-north branford-official-1" name="Scott Nicol" title="Town Manager" phone="(203) 484-6000" email address="Snicol@northbranfordct.gov")
-					(official id="ct-new haven-north branford-official-2" name="Rose Marie Angeloni" title="Mayor" phone="(203) 488-2537" email address="rangeloni@northbranfordct.gov")
+					(official id="ct-new haven-north branford-official-1" name="Scott Nicol" title="Town Manager" phone="(203) 484-6000" email address="Snicol@northbranfordct.gov" status="sample")
+					(official id="ct-new haven-north branford-official-2" name="Rose Marie Angeloni" title="Mayor" phone="(203) 488-2537" email address="rangeloni@northbranfordct.gov" status="sample")
 				districts
 					(district id="ct-new haven-north branford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -909,7 +909,7 @@ civic
 			north haven
 				(municipality place id="ct-new haven-municipality-17" name="North Haven" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-north haven-official-1" name="Michael J. Freda" title="First Selectman" phone="(203) 239-5321" email address="firstselectman@northhaven-ct.gov")
+					(official id="ct-new haven-north haven-official-1" name="Michael J. Freda" title="First Selectman" phone="(203) 239-5321" email address="firstselectman@northhaven-ct.gov" status="sample")
 				districts
 					(district id="ct-new haven-north haven-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -917,7 +917,7 @@ civic
 			orange
 				(municipality place id="ct-new haven-municipality-18" name="Orange" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-orange-official-1" name="James M. Zeoli" title="First Selectman" phone="(203) 891-4737" email address="jzeoli@orange-ct.gov")
+					(official id="ct-new haven-orange-official-1" name="James M. Zeoli" title="First Selectman" phone="(203) 891-4737" email address="jzeoli@orange-ct.gov" status="sample")
 				districts
 					(district id="ct-new haven-orange-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -925,7 +925,7 @@ civic
 			oxford
 				(municipality place id="ct-new haven-municipality-19" name="Oxford" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-oxford-official-1" name="George R. Temple" title="First Selectman" phone="(203) 888-2543" email address="firstselectman@oxford-ct.gov")
+					(official id="ct-new haven-oxford-official-1" name="George R. Temple" title="First Selectman" phone="(203) 888-2543" email address="firstselectman@oxford-ct.gov" status="sample")
 				districts
 					(district id="ct-new haven-oxford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -933,7 +933,7 @@ civic
 			prospect
 				(municipality place id="ct-new haven-municipality-20" name="Prospect" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-prospect-official-1" name="Robert J. Chatfield" title="Mayor" phone="(203) 758-4461" email address="info@townofprospect.org")
+					(official id="ct-new haven-prospect-official-1" name="Robert J. Chatfield" title="Mayor" phone="(203) 758-4461" email address="info@townofprospect.org" status="sample")
 				districts
 					(district id="ct-new haven-prospect-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -941,7 +941,7 @@ civic
 			seymour
 				(municipality place id="ct-new haven-municipality-21" name="Seymour" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-seymour-official-1" name="Annmarie Drugonis" title="First Selectwoman" phone="(203) 888-2511" email address="adrugonis@seymourct.org")
+					(official id="ct-new haven-seymour-official-1" name="Annmarie Drugonis" title="First Selectwoman" phone="(203) 888-2511" email address="adrugonis@seymourct.org" status="sample")
 				districts
 					(district id="ct-new haven-seymour-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -949,7 +949,7 @@ civic
 			southbury
 				(municipality place id="ct-new haven-municipality-22" name="Southbury" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-southbury-official-1" name="Tim O'Neil" title="First Selectman" phone="(203) 262-0647" email address="selectman@southbury-ct.gov")
+					(official id="ct-new haven-southbury-official-1" name="Tim O'Neil" title="First Selectman" phone="(203) 262-0647" email address="selectman@southbury-ct.gov" status="sample")
 				districts
 					(district id="ct-new haven-southbury-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -957,7 +957,7 @@ civic
 			wallingford
 				(municipality place id="ct-new haven-municipality-23" name="Wallingford" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-wallingford-official-1" name="Vincent Cervoni" title="Mayor" phone="(203) 294-2070" email address="mayor@wallingfordct.gov")
+					(official id="ct-new haven-wallingford-official-1" name="Vincent Cervoni" title="Mayor" phone="(203) 294-2070" email address="mayor@wallingfordct.gov" status="sample")
 				districts
 					(district id="ct-new haven-wallingford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -965,7 +965,7 @@ civic
 			waterbury
 				(municipality place id="ct-new haven-municipality-24" name="Waterbury" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-waterbury-official-1" name="Paul Pernerewski" title="Mayor" phone="(203) 574-6712" email address="ppernerewski@waterburyct.org")
+					(official id="ct-new haven-waterbury-official-1" name="Paul Pernerewski" title="Mayor" phone="(203) 574-6712" email address="ppernerewski@waterburyct.org" status="sample")
 				districts
 					(district id="ct-new haven-waterbury-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -973,7 +973,7 @@ civic
 			west haven
 				(municipality place id="ct-new haven-municipality-25" name="West Haven" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-west haven-official-1" name="Dorinda Borer" title="Mayor" phone="(203) 937-3511" email address="dborer@westhaven-ct.gov")
+					(official id="ct-new haven-west haven-official-1" name="Dorinda Borer" title="Mayor" phone="(203) 937-3511" email address="dborer@westhaven-ct.gov" status="sample")
 				districts
 					(district id="ct-new haven-west haven-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -981,7 +981,7 @@ civic
 			wolcott
 				(municipality place id="ct-new haven-municipality-26" name="Wolcott" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-wolcott-official-1" name="Thomas G. Dunn" title="Mayor" phone="(203) 879-8100" email address="tdunn@wolcottct.org")
+					(official id="ct-new haven-wolcott-official-1" name="Thomas G. Dunn" title="Mayor" phone="(203) 879-8100" email address="tdunn@wolcottct.org" status="sample")
 				districts
 					(district id="ct-new haven-wolcott-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -989,7 +989,7 @@ civic
 			woodbridge
 				(municipality place id="ct-new haven-municipality-27" name="Woodbridge" population="12345" status="sample"
 				officials
-					(official id="ct-new haven-woodbridge-official-1" name="Mica Cardozo" title="First Selectman" phone="(203) 389-3401" email address="mcardozo@woodbridgect.gov")
+					(official id="ct-new haven-woodbridge-official-1" name="Mica Cardozo" title="First Selectman" phone="(203) 389-3401" email address="mcardozo@woodbridgect.gov" status="sample")
 				districts
 					(district id="ct-new haven-woodbridge-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -998,7 +998,7 @@ civic
 			bozrah
 				(municipality place id="ct-new london-municipality-1" name="Bozrah" population="12345" status="sample"
 				officials
-					(official id="ct-new london-bozrah-official-1" name="Glenn Pianka" title="First Selectman" phone="(860) 889-2689" email address="Firstselectman@bozrahct.org")
+					(official id="ct-new london-bozrah-official-1" name="Glenn Pianka" title="First Selectman" phone="(860) 889-2689" email address="Firstselectman@bozrahct.org" status="sample")
 				districts
 					(district id="ct-new london-bozrah-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1006,7 +1006,7 @@ civic
 			city of groton
 				(municipality place id="ct-new london-municipality-2" name="City of Groton" population="12345" status="sample"
 				officials
-					(official id="ct-new london-city of groton-official-1" name="Jill Rusk" title="Mayor" phone="(860) 446-4103" email address="mayor@cityofgroton-ct.gov")
+					(official id="ct-new london-city of groton-official-1" name="Jill Rusk" title="Mayor" phone="(860) 446-4103" email address="mayor@cityofgroton-ct.gov" status="sample")
 				districts
 					(district id="ct-new london-city of groton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1014,7 +1014,7 @@ civic
 			colchester
 				(municipality place id="ct-new london-municipality-3" name="Colchester" population="12345" status="sample"
 				officials
-					(official id="ct-new london-colchester-official-1" name="Bernard Dennler" title="First Selectman" phone="(860) 537-7222" email address="bdennler@colchesterct.gov")
+					(official id="ct-new london-colchester-official-1" name="Bernard Dennler" title="First Selectman" phone="(860) 537-7222" email address="bdennler@colchesterct.gov" status="sample")
 				districts
 					(district id="ct-new london-colchester-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1022,7 +1022,7 @@ civic
 			east lyme
 				(municipality place id="ct-new london-municipality-4" name="East Lyme" population="12345" status="sample"
 				officials
-					(official id="ct-new london-east lyme-official-1" name="Dan Cunningham" title="First Selectman" phone="(860) 739-6931" email address="dcunningham@eltownhall.com")
+					(official id="ct-new london-east lyme-official-1" name="Dan Cunningham" title="First Selectman" phone="(860) 739-6931" email address="dcunningham@eltownhall.com" status="sample")
 				districts
 					(district id="ct-new london-east lyme-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1030,7 +1030,7 @@ civic
 			franklin
 				(municipality place id="ct-new london-municipality-5" name="Franklin" population="12345" status="sample"
 				officials
-					(official id="ct-new london-franklin-official-1" name="Judi Novosad" title="First Selectman" phone="(860) 642-6055" email address="firstselectman@franklinct.gov")
+					(official id="ct-new london-franklin-official-1" name="Judi Novosad" title="First Selectman" phone="(860) 642-6055" email address="firstselectman@franklinct.gov" status="sample")
 				districts
 					(district id="ct-new london-franklin-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1038,7 +1038,7 @@ civic
 			griswold
 				(municipality place id="ct-new london-municipality-6" name="Griswold" population="12345" status="sample"
 				officials
-					(official id="ct-new london-griswold-official-1" name="Tina Falck" title="First Selectman" phone="(860) 376-7060" email address="firstselectman@griswold-ct.org")
+					(official id="ct-new london-griswold-official-1" name="Tina Falck" title="First Selectman" phone="(860) 376-7060" email address="firstselectman@griswold-ct.org" status="sample")
 				districts
 					(district id="ct-new london-griswold-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1046,8 +1046,8 @@ civic
 			groton
 				(municipality place id="ct-new london-municipality-7" name="Groton" population="12345" status="sample"
 				officials
-					(official id="ct-new london-groton-official-1" name="Juliette Parker" title="Mayor" phone="(860) 441-6630" email address="jparker@groton-ct.gov")
-					(official id="ct-new london-groton-official-2" name="John Burt" title="Town Manager" phone="(860) 441-6633" email address="jburt@groton-ct.gov")
+					(official id="ct-new london-groton-official-1" name="Juliette Parker" title="Mayor" phone="(860) 441-6630" email address="jparker@groton-ct.gov" status="sample")
+					(official id="ct-new london-groton-official-2" name="John Burt" title="Town Manager" phone="(860) 441-6633" email address="jburt@groton-ct.gov" status="sample")
 				districts
 					(district id="ct-new london-groton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1055,7 +1055,7 @@ civic
 			groton long point
 				(municipality place id="ct-new london-municipality-8" name="Groton Long Point" population="12345" status="sample"
 				officials
-					(official id="ct-new london-groton long point-official-1" name="Andrea Frickman" title="Association Manager" phone="(860) 536-4736" email address="office@glpct.org")
+					(official id="ct-new london-groton long point-official-1" name="Andrea Frickman" title="Association Manager" phone="(860) 536-4736" email address="office@glpct.org" status="sample")
 				districts
 					(district id="ct-new london-groton long point-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1063,7 +1063,7 @@ civic
 			lebanon
 				(municipality place id="ct-new london-municipality-9" name="Lebanon" population="12345" status="sample"
 				officials
-					(official id="ct-new london-lebanon-official-1" name="Kathleen Smith" title="First Selectman" phone="(860) 642-6100" email address="ksmith@lebanonct.gov")
+					(official id="ct-new london-lebanon-official-1" name="Kathleen Smith" title="First Selectman" phone="(860) 642-6100" email address="ksmith@lebanonct.gov" status="sample")
 				districts
 					(district id="ct-new london-lebanon-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1071,7 +1071,7 @@ civic
 			ledyard
 				(municipality place id="ct-new london-municipality-10" name="Ledyard" population="12345" status="sample"
 				officials
-					(official id="ct-new london-ledyard-official-1" name="Fred Allyn III" title="Mayor" phone="(860) 454-3221" email address="Mayor@Ledyardct.org")
+					(official id="ct-new london-ledyard-official-1" name="Fred Allyn III" title="Mayor" phone="(860) 454-3221" email address="Mayor@Ledyardct.org" status="sample")
 				districts
 					(district id="ct-new london-ledyard-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1079,7 +1079,7 @@ civic
 			lisbon
 				(municipality place id="ct-new london-municipality-11" name="Lisbon" population="12345" status="sample"
 				officials
-					(official id="ct-new london-lisbon-official-1" name="Thomas W. Sparkman" title="First Selectman" phone="(860) 376-3400" email address="tsparkman@lisbonct.com")
+					(official id="ct-new london-lisbon-official-1" name="Thomas W. Sparkman" title="First Selectman" phone="(860) 376-3400" email address="tsparkman@lisbonct.com" status="sample")
 				districts
 					(district id="ct-new london-lisbon-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1087,7 +1087,7 @@ civic
 			lyme
 				(municipality place id="ct-new london-municipality-12" name="Lyme" population="12345" status="sample"
 				officials
-					(official id="ct-new london-lyme-official-1" name="Christine E. Zelek" title="First Selectwoman" phone="(860) 434-7733" email address="selectman@townlyme.org")
+					(official id="ct-new london-lyme-official-1" name="Christine E. Zelek" title="First Selectwoman" phone="(860) 434-7733" email address="selectman@townlyme.org" status="sample")
 				districts
 					(district id="ct-new london-lyme-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1095,7 +1095,7 @@ civic
 			montville
 				(municipality place id="ct-new london-municipality-13" name="Montville" population="12345" status="sample"
 				officials
-					(official id="ct-new london-montville-official-1" name="Leonard Bunnell Sr." title="Mayor" phone="(860) 848-6702" email address="lbunnell@montville-ct.org")
+					(official id="ct-new london-montville-official-1" name="Leonard Bunnell Sr." title="Mayor" phone="(860) 848-6702" email address="lbunnell@montville-ct.org" status="sample")
 				districts
 					(district id="ct-new london-montville-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1103,8 +1103,8 @@ civic
 			new london
 				(municipality place id="ct-new london-municipality-14" name="New London" population="12345" status="sample"
 				officials
-					(official id="ct-new london-new london-official-1" name="Steven Fields" title="Chief Administrative Officer" phone="(860) 447-5201" email address="sfields@newlondonct.org")
-					(official id="ct-new london-new london-official-2" name="Michael Ernest Passero" title="Mayor" phone="(860) 447-5201" email address="mpassero@newlondonct.gov")
+					(official id="ct-new london-new london-official-1" name="Steven Fields" title="Chief Administrative Officer" phone="(860) 447-5201" email address="sfields@newlondonct.org" status="sample")
+					(official id="ct-new london-new london-official-2" name="Michael Ernest Passero" title="Mayor" phone="(860) 447-5201" email address="mpassero@newlondonct.gov" status="sample")
 				districts
 					(district id="ct-new london-new london-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1112,7 +1112,7 @@ civic
 			north stonington
 				(municipality place id="ct-new london-municipality-15" name="North Stonington" population="12345" status="sample"
 				officials
-					(official id="ct-new london-north stonington-official-1" name="Bob Carlson" title="First Selectman" phone="(860) 535-2877" email address="selectmen@northstoningtonct.gov")
+					(official id="ct-new london-north stonington-official-1" name="Bob Carlson" title="First Selectman" phone="(860) 535-2877" email address="selectmen@northstoningtonct.gov" status="sample")
 				districts
 					(district id="ct-new london-north stonington-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1120,8 +1120,8 @@ civic
 			norwich
 				(municipality place id="ct-new london-municipality-16" name="Norwich" population="12345" status="sample"
 				officials
-					(official id="ct-new london-norwich-official-1" name="John L. Salomone" title="City Manager" phone="(860) 823-3747" email address="cmoffice@cityofnorwich.org")
-					(official id="ct-new london-norwich-official-2" name="Swarnjit Singh" title="Mayor" phone="(860) 823-3743" email address="ssingh@cityofnorwich.org")
+					(official id="ct-new london-norwich-official-1" name="John L. Salomone" title="City Manager" phone="(860) 823-3747" email address="cmoffice@cityofnorwich.org" status="sample")
+					(official id="ct-new london-norwich-official-2" name="Swarnjit Singh" title="Mayor" phone="(860) 823-3743" email address="ssingh@cityofnorwich.org" status="sample")
 				districts
 					(district id="ct-new london-norwich-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1129,7 +1129,7 @@ civic
 			old lyme
 				(municipality place id="ct-new london-municipality-17" name="Old Lyme" population="12345" status="sample"
 				officials
-					(official id="ct-new london-old lyme-official-1" name="Martha Shoemaker" title="First Selectwoman" phone="(860) 434-1605" email address="mshoemaker@oldlyme-ct.gov")
+					(official id="ct-new london-old lyme-official-1" name="Martha Shoemaker" title="First Selectwoman" phone="(860) 434-1605" email address="mshoemaker@oldlyme-ct.gov" status="sample")
 				districts
 					(district id="ct-new london-old lyme-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1137,7 +1137,7 @@ civic
 			preston
 				(municipality place id="ct-new london-municipality-18" name="Preston" population="12345" status="sample"
 				officials
-					(official id="ct-new london-preston-official-1" name="Sandra L. Allyn-Gauthier" title="First Selectwoman" phone="(860) 887-5581" email address="allyngauthier@prestonct.gov")
+					(official id="ct-new london-preston-official-1" name="Sandra L. Allyn-Gauthier" title="First Selectwoman" phone="(860) 887-5581" email address="allyngauthier@prestonct.gov" status="sample")
 				districts
 					(district id="ct-new london-preston-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1145,7 +1145,7 @@ civic
 			salem
 				(municipality place id="ct-new london-municipality-19" name="Salem" population="12345" status="sample"
 				officials
-					(official id="ct-new london-salem-official-1" name="Sue Spang" title="First Selectwoman" phone="(860) 859-3873" email address="sue.spang@salemct.gov")
+					(official id="ct-new london-salem-official-1" name="Sue Spang" title="First Selectwoman" phone="(860) 859-3873" email address="sue.spang@salemct.gov" status="sample")
 				districts
 					(district id="ct-new london-salem-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1153,7 +1153,7 @@ civic
 			sprague
 				(municipality place id="ct-new london-municipality-20" name="Sprague" population="12345" status="sample"
 				officials
-					(official id="ct-new london-sprague-official-1" name="Cheryl Allen Blanchard" title="First Selectman" phone="(860) 822-3000" email address="firstselectman@ctsprague.org")
+					(official id="ct-new london-sprague-official-1" name="Cheryl Allen Blanchard" title="First Selectman" phone="(860) 822-3000" email address="firstselectman@ctsprague.org" status="sample")
 				districts
 					(district id="ct-new london-sprague-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1161,7 +1161,7 @@ civic
 			stonington
 				(municipality place id="ct-new london-municipality-21" name="Stonington" population="12345" status="sample"
 				officials
-					(official id="ct-new london-stonington-official-1" name="William Middleton" title="First Selectman" phone="(860) 535-5050" email address="bmiddleton@stonington-ct.gov")
+					(official id="ct-new london-stonington-official-1" name="William Middleton" title="First Selectman" phone="(860) 535-5050" email address="bmiddleton@stonington-ct.gov" status="sample")
 				districts
 					(district id="ct-new london-stonington-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1169,7 +1169,7 @@ civic
 			voluntown
 				(municipality place id="ct-new london-municipality-22" name="Voluntown" population="12345" status="sample"
 				officials
-					(official id="ct-new london-voluntown-official-1" name="Brian Muschiano" title="First Selectman" phone="(860) 376-5880" email address="bmuschiano@voluntown.gov")
+					(official id="ct-new london-voluntown-official-1" name="Brian Muschiano" title="First Selectman" phone="(860) 376-5880" email address="bmuschiano@voluntown.gov" status="sample")
 				districts
 					(district id="ct-new london-voluntown-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1177,7 +1177,7 @@ civic
 			waterford
 				(municipality place id="ct-new london-municipality-23" name="Waterford" population="12345" status="sample"
 				officials
-					(official id="ct-new london-waterford-official-1" name="Robert J. Brule" title="First Selectman" phone="(860) 444-5834" email address="rbrule@waterfordct.org")
+					(official id="ct-new london-waterford-official-1" name="Robert J. Brule" title="First Selectman" phone="(860) 444-5834" email address="rbrule@waterfordct.org" status="sample")
 				districts
 					(district id="ct-new london-waterford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1186,8 +1186,8 @@ civic
 			andover
 				(municipality place id="ct-tolland-municipality-1" name="Andover" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-andover-official-1" name="Jeffrey J. Maguire" title="First Selectman" phone="(860) 742-4035" email address="jmaguire@andoverct.org")
-					(official id="ct-tolland-andover-official-2" name="Matthew Streeter" title="Town Administrator" phone="(860) 742-4035" email address="townadministrator@andoverct.org")
+					(official id="ct-tolland-andover-official-1" name="Jeffrey J. Maguire" title="First Selectman" phone="(860) 742-4035" email address="jmaguire@andoverct.org" status="sample")
+					(official id="ct-tolland-andover-official-2" name="Matthew Streeter" title="Town Administrator" phone="(860) 742-4035" email address="townadministrator@andoverct.org" status="sample")
 				districts
 					(district id="ct-tolland-andover-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1195,9 +1195,9 @@ civic
 			bolton
 				(municipality place id="ct-tolland-municipality-2" name="Bolton" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-bolton-official-1" name="Kathy Mccavanagh" title="Assistant Town Administrator" phone="(860) 649-8066" email address="hr@boltonct.gov")
-					(official id="ct-tolland-bolton-official-2" name="Rodney Fournier" title="First Selectman" phone="(860) 649-8066" email address="rfournier@boltonct.gov")
-					(official id="ct-tolland-bolton-official-3" name="Jim Rupert" title="Town Administrator" phone="(860) 649-8066" email address="jrupert@boltonct.gov")
+					(official id="ct-tolland-bolton-official-1" name="Kathy Mccavanagh" title="Assistant Town Administrator" phone="(860) 649-8066" email address="hr@boltonct.gov" status="sample")
+					(official id="ct-tolland-bolton-official-2" name="Rodney Fournier" title="First Selectman" phone="(860) 649-8066" email address="rfournier@boltonct.gov" status="sample")
+					(official id="ct-tolland-bolton-official-3" name="Jim Rupert" title="Town Administrator" phone="(860) 649-8066" email address="jrupert@boltonct.gov" status="sample")
 				districts
 					(district id="ct-tolland-bolton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1205,7 +1205,7 @@ civic
 			columbia
 				(municipality place id="ct-tolland-municipality-3" name="Columbia" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-columbia-official-1" name="Steven M. Everett" title="First Selectman" phone="(860) 228-0110" email address="severett@columbiact.org")
+					(official id="ct-tolland-columbia-official-1" name="Steven M. Everett" title="First Selectman" phone="(860) 228-0110" email address="severett@columbiact.org" status="sample")
 				districts
 					(district id="ct-tolland-columbia-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1213,8 +1213,8 @@ civic
 			coventry
 				(municipality place id="ct-tolland-municipality-4" name="Coventry" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-coventry-official-1" name="Lisa Thomas" title="Chairperson Town Council" phone="(860) 742-2256" email address="lthomas@coventry-ct.gov")
-					(official id="ct-tolland-coventry-official-2" name="James Drumm" title="Town Manager" phone="(860) 742-6324" email address="jdrumm@coventry-ct.gov")
+					(official id="ct-tolland-coventry-official-1" name="Lisa Thomas" title="Chairperson Town Council" phone="(860) 742-2256" email address="lthomas@coventry-ct.gov" status="sample")
+					(official id="ct-tolland-coventry-official-2" name="James Drumm" title="Town Manager" phone="(860) 742-6324" email address="jdrumm@coventry-ct.gov" status="sample")
 				districts
 					(district id="ct-tolland-coventry-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1222,8 +1222,8 @@ civic
 			ellington
 				(municipality place id="ct-tolland-municipality-5" name="Ellington" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-ellington-official-1" name="Laurie Burstein" title="First Selectman" phone="(860) 870-3100" email address="lburstein@ellington-ct.gov")
-					(official id="ct-tolland-ellington-official-2" name="Matthew Reed" title="Town Administrator" phone="(860) 870-3100" email address="info@ellington-ct.gov")
+					(official id="ct-tolland-ellington-official-1" name="Laurie Burstein" title="First Selectman" phone="(860) 870-3100" email address="lburstein@ellington-ct.gov" status="sample")
+					(official id="ct-tolland-ellington-official-2" name="Matthew Reed" title="Town Administrator" phone="(860) 870-3100" email address="info@ellington-ct.gov" status="sample")
 				districts
 					(district id="ct-tolland-ellington-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1231,8 +1231,8 @@ civic
 			hebron
 				(municipality place id="ct-tolland-municipality-6" name="Hebron" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-hebron-official-1" name="Keith C. Petit" title="Chairman of the Board of Selectmen" phone="(860) 228-5971" email address="bos@hebronct.gov")
-					(official id="ct-tolland-hebron-official-2" name="Donna Lanza" title="Interim Town Manager" phone="(860) 228-5971" email address="dlanza@hebronct.gov")
+					(official id="ct-tolland-hebron-official-1" name="Keith C. Petit" title="Chairman of the Board of Selectmen" phone="(860) 228-5971" email address="bos@hebronct.gov" status="sample")
+					(official id="ct-tolland-hebron-official-2" name="Donna Lanza" title="Interim Town Manager" phone="(860) 228-5971" email address="dlanza@hebronct.gov" status="sample")
 				districts
 					(district id="ct-tolland-hebron-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1240,8 +1240,8 @@ civic
 			mansfield
 				(municipality place id="ct-tolland-municipality-7" name="Mansfield" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-mansfield-official-1" name="Antonia Moran" title="Mayor" phone="(860) 429-3336" email address="MoranT@mansfieldct.org")
-					(official id="ct-tolland-mansfield-official-2" name="Ryan Aylesworth" title="Town Manager" phone="(860) 429-3336" email address="TownMngr@mansfieldct.org")
+					(official id="ct-tolland-mansfield-official-1" name="Antonia Moran" title="Mayor" phone="(860) 429-3336" email address="MoranT@mansfieldct.org" status="sample")
+					(official id="ct-tolland-mansfield-official-2" name="Ryan Aylesworth" title="Town Manager" phone="(860) 429-3336" email address="TownMngr@mansfieldct.org" status="sample")
 				districts
 					(district id="ct-tolland-mansfield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1249,7 +1249,7 @@ civic
 			somers
 				(municipality place id="ct-tolland-municipality-8" name="Somers" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-somers-official-1" name="Tim Keeney" title="First Selectman" phone="(860) 763-8200" email address="tkeeney@somersct.gov")
+					(official id="ct-tolland-somers-official-1" name="Tim Keeney" title="First Selectman" phone="(860) 763-8200" email address="tkeeney@somersct.gov" status="sample")
 				districts
 					(district id="ct-tolland-somers-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1257,7 +1257,7 @@ civic
 			stafford
 				(municipality place id="ct-tolland-municipality-9" name="Stafford" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-stafford-official-1" name="William Morrison" title="First Selectman" phone="(860) 684-1777" email address="firstselectman@staffordct.org")
+					(official id="ct-tolland-stafford-official-1" name="William Morrison" title="First Selectman" phone="(860) 684-1777" email address="firstselectman@staffordct.org" status="sample")
 				districts
 					(district id="ct-tolland-stafford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1265,8 +1265,8 @@ civic
 			tolland
 				(municipality place id="ct-tolland-municipality-10" name="Tolland" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-tolland-official-1" name="Chris Moran" title="Chairperson Town Council" phone="(860) 871-3600" email address="cmoran@tollandct.gov")
-					(official id="ct-tolland-tolland-official-2" name="Brian Foley" title="Town Manager" phone="(860) 871-3600" email address="bfoley@tollandct.gov")
+					(official id="ct-tolland-tolland-official-1" name="Chris Moran" title="Chairperson Town Council" phone="(860) 871-3600" email address="cmoran@tollandct.gov" status="sample")
+					(official id="ct-tolland-tolland-official-2" name="Brian Foley" title="Town Manager" phone="(860) 871-3600" email address="bfoley@tollandct.gov" status="sample")
 				districts
 					(district id="ct-tolland-tolland-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1274,7 +1274,7 @@ civic
 			union
 				(municipality place id="ct-tolland-municipality-11" name="Union" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-union-official-1" name="David D. Eaton" title="First Selectman" phone="(860) 684-3812" email address="firstselectman@unionconnecticut.org")
+					(official id="ct-tolland-union-official-1" name="David D. Eaton" title="First Selectman" phone="(860) 684-3812" email address="firstselectman@unionconnecticut.org" status="sample")
 				districts
 					(district id="ct-tolland-union-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1282,8 +1282,8 @@ civic
 			vernon
 				(municipality place id="ct-tolland-municipality-12" name="Vernon" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-vernon-official-1" name="Daniel A. Champagne" title="Mayor" phone="(860) 870-3600" email address="dchampagne@vernon-ct.gov")
-					(official id="ct-tolland-vernon-official-2" name="John Kleinhans" title="Town Administrator" phone="(860) 870-3665" email address="jkleinhans@vernon-ct.gov")
+					(official id="ct-tolland-vernon-official-1" name="Daniel A. Champagne" title="Mayor" phone="(860) 870-3600" email address="dchampagne@vernon-ct.gov" status="sample")
+					(official id="ct-tolland-vernon-official-2" name="John Kleinhans" title="Town Administrator" phone="(860) 870-3665" email address="jkleinhans@vernon-ct.gov" status="sample")
 				districts
 					(district id="ct-tolland-vernon-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1291,7 +1291,7 @@ civic
 			willington
 				(municipality place id="ct-tolland-municipality-13" name="Willington" population="12345" status="sample"
 				officials
-					(official id="ct-tolland-willington-official-1" name="Michael Makuch" title="First Selectman" phone="(860) 487-3100" email address="MMakuch@willingtonct.gov")
+					(official id="ct-tolland-willington-official-1" name="Michael Makuch" title="First Selectman" phone="(860) 487-3100" email address="MMakuch@willingtonct.gov" status="sample")
 				districts
 					(district id="ct-tolland-willington-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1300,7 +1300,7 @@ civic
 			ashford
 				(municipality place id="ct-windham-municipality-1" name="Ashford" population="12345" status="sample"
 				officials
-					(official id="ct-windham-ashford-official-1" name="Cathryn Silver-Smith" title="First Selectwoman" phone="(860) 487-4400" email address="firstselectman@ashfordct.gov")
+					(official id="ct-windham-ashford-official-1" name="Cathryn Silver-Smith" title="First Selectwoman" phone="(860) 487-4400" email address="firstselectman@ashfordct.gov" status="sample")
 				districts
 					(district id="ct-windham-ashford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1308,7 +1308,7 @@ civic
 			brooklyn
 				(municipality place id="ct-windham-municipality-2" name="Brooklyn" population="12345" status="sample"
 				officials
-					(official id="ct-windham-brooklyn-official-1" name="Joe Bellavance" title="First Selectman" phone="(860) 779-3411" email address="j.bellavance@brooklynct.org")
+					(official id="ct-windham-brooklyn-official-1" name="Joe Bellavance" title="First Selectman" phone="(860) 779-3411" email address="j.bellavance@brooklynct.org" status="sample")
 				districts
 					(district id="ct-windham-brooklyn-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1316,7 +1316,7 @@ civic
 			canterbury
 				(municipality place id="ct-windham-municipality-3" name="Canterbury" population="12345" status="sample"
 				officials
-					(official id="ct-windham-canterbury-official-1" name="Christopher Lippke" title="First Selectman" phone="(860) 546-9693" email address="firstselectman@canterburyct.org")
+					(official id="ct-windham-canterbury-official-1" name="Christopher Lippke" title="First Selectman" phone="(860) 546-9693" email address="firstselectman@canterburyct.org" status="sample")
 				districts
 					(district id="ct-windham-canterbury-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1324,7 +1324,7 @@ civic
 			chaplin
 				(municipality place id="ct-windham-municipality-4" name="Chaplin" population="12345" status="sample"
 				officials
-					(official id="ct-windham-chaplin-official-1" name="James Harrington" title="First Selectman" phone="(860) 455-0073" email address="firstselectman@chaplinct.org")
+					(official id="ct-windham-chaplin-official-1" name="James Harrington" title="First Selectman" phone="(860) 455-0073" email address="firstselectman@chaplinct.org" status="sample")
 				districts
 					(district id="ct-windham-chaplin-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1332,7 +1332,7 @@ civic
 			eastford
 				(municipality place id="ct-windham-municipality-5" name="Eastford" population="12345" status="sample"
 				officials
-					(official id="ct-windham-eastford-official-1" name="Deborah Richards" title="First Selectman" phone="(860) 974-0133" email address="Deborah.Richards@eastfordct.gov")
+					(official id="ct-windham-eastford-official-1" name="Deborah Richards" title="First Selectman" phone="(860) 974-0133" email address="Deborah.Richards@eastfordct.gov" status="sample")
 				districts
 					(district id="ct-windham-eastford-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1340,7 +1340,7 @@ civic
 			hampton
 				(municipality place id="ct-windham-municipality-6" name="Hampton" population="12345" status="sample"
 				officials
-					(official id="ct-windham-hampton-official-1" name="Allan R. Cahill" title="First Selectman" phone="(860) 455-9132" email address="firstselectman@hamptonct.org")
+					(official id="ct-windham-hampton-official-1" name="Allan R. Cahill" title="First Selectman" phone="(860) 455-9132" email address="firstselectman@hamptonct.org" status="sample")
 				districts
 					(district id="ct-windham-hampton-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1348,8 +1348,8 @@ civic
 			killingly
 				(municipality place id="ct-windham-municipality-7" name="Killingly" population="12345" status="sample"
 				officials
-					(official id="ct-windham-killingly-official-1" name="Jason Anderson" title="Chairman Town Council" phone="(860) 779-5300" email address="janderson@killinglyct.gov")
-					(official id="ct-windham-killingly-official-2" name="Brian Palaia" title="Town Manager" phone="(860) 779-5335" email address="bpalaia@killinglyct.gov")
+					(official id="ct-windham-killingly-official-1" name="Jason Anderson" title="Chairman Town Council" phone="(860) 779-5300" email address="janderson@killinglyct.gov" status="sample")
+					(official id="ct-windham-killingly-official-2" name="Brian Palaia" title="Town Manager" phone="(860) 779-5335" email address="bpalaia@killinglyct.gov" status="sample")
 				districts
 					(district id="ct-windham-killingly-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1357,7 +1357,7 @@ civic
 			plainfield
 				(municipality place id="ct-windham-municipality-8" name="Plainfield" population="12345" status="sample"
 				officials
-					(official id="ct-windham-plainfield-official-1" name="Kevin Cunningham" title="First Selectman" phone="(860) 230-3001" email address="Kcunninghamselectman@plainfieldct.org")
+					(official id="ct-windham-plainfield-official-1" name="Kevin Cunningham" title="First Selectman" phone="(860) 230-3001" email address="Kcunninghamselectman@plainfieldct.org" status="sample")
 				districts
 					(district id="ct-windham-plainfield-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1365,7 +1365,7 @@ civic
 			pomfret
 				(municipality place id="ct-windham-municipality-9" name="Pomfret" population="12345" status="sample"
 				officials
-					(official id="ct-windham-pomfret-official-1" name="Maureen Nicholson" title="First Selectman" phone="(860) 974-0191" email address="maureen.nicholson@pomfretct.gov")
+					(official id="ct-windham-pomfret-official-1" name="Maureen Nicholson" title="First Selectman" phone="(860) 974-0191" email address="maureen.nicholson@pomfretct.gov" status="sample")
 				districts
 					(district id="ct-windham-pomfret-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1373,8 +1373,8 @@ civic
 			putnam
 				(municipality place id="ct-windham-municipality-10" name="Putnam" population="12345" status="sample"
 				officials
-					(official id="ct-windham-putnam-official-1" name="Norman Barney Seney" title="Mayor" phone="(860) 963-6800" email address="barney.seney@putnamct.us")
-					(official id="ct-windham-putnam-official-2" name="Elaine Sistare" title="Town Administrator" phone="(860)963-6800" email address="elaine.sistare@putnamct.us")
+					(official id="ct-windham-putnam-official-1" name="Norman Barney Seney" title="Mayor" phone="(860) 963-6800" email address="barney.seney@putnamct.us" status="sample")
+					(official id="ct-windham-putnam-official-2" name="Elaine Sistare" title="Town Administrator" phone="(860)963-6800" email address="elaine.sistare@putnamct.us" status="sample")
 				districts
 					(district id="ct-windham-putnam-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1382,7 +1382,7 @@ civic
 			scotland
 				(municipality place id="ct-windham-municipality-11" name="Scotland" population="12345" status="sample"
 				officials
-					(official id="ct-windham-scotland-official-1" name="Dana Barrow Jr" title="First Selectman" phone="(860) 456-7797" email address="Firstselectman@scotlandct.org")
+					(official id="ct-windham-scotland-official-1" name="Dana Barrow Jr" title="First Selectman" phone="(860) 456-7797" email address="Firstselectman@scotlandct.org" status="sample")
 				districts
 					(district id="ct-windham-scotland-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1390,7 +1390,7 @@ civic
 			sterling
 				(municipality place id="ct-windham-municipality-12" name="Sterling" population="12345" status="sample"
 				officials
-					(official id="ct-windham-sterling-official-1" name="Myron "Jack' Joslyn" title="First Selectman" phone="(806) 564-2904" email address="jjoslyn@sterlingct.gov")
+					(official id="ct-windham-sterling-official-1" name="Myron "Jack' Joslyn" title="First Selectman" phone="(806) 564-2904" email address="jjoslyn@sterlingct.gov" status="sample")
 				districts
 					(district id="ct-windham-sterling-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1398,7 +1398,7 @@ civic
 			thompson
 				(municipality place id="ct-windham-municipality-13" name="Thompson" population="12345" status="sample"
 				officials
-					(official id="ct-windham-thompson-official-1" name="Nick Donohue" title="First Selectman" phone="(860) 923-9561" email address="firstselectman@thompsonct.org")
+					(official id="ct-windham-thompson-official-1" name="Nick Donohue" title="First Selectman" phone="(860) 923-9561" email address="firstselectman@thompsonct.org" status="sample")
 				districts
 					(district id="ct-windham-thompson-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1406,8 +1406,8 @@ civic
 			windham
 				(municipality place id="ct-windham-municipality-14" name="Windham" population="12345" status="sample"
 				officials
-					(official id="ct-windham-windham-official-1" name="Thomas DeVivo" title="Mayor" phone="(860) 423-8215" email address="mayordevivo@windhamct.gov")
-					(official id="ct-windham-windham-official-2" name="Robert Zarnetske" title="Town Manager" phone="(860) 465-3004" email address="rzarnetske@windhamct.gov")
+					(official id="ct-windham-windham-official-1" name="Thomas DeVivo" title="Mayor" phone="(860) 423-8215" email address="mayordevivo@windhamct.gov" status="sample")
+					(official id="ct-windham-windham-official-2" name="Robert Zarnetske" title="Town Manager" phone="(860) 465-3004" email address="rzarnetske@windhamct.gov" status="sample")
 				districts
 					(district id="ct-windham-windham-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1415,7 +1415,7 @@ civic
 			woodstock
 				(municipality place id="ct-windham-municipality-15" name="Woodstock" population="12345" status="sample"
 				officials
-					(official id="ct-windham-woodstock-official-1" name="Chandler L. Paquette" title="First Selectman" phone="(860) 928-0208" email address="firstselectman@woodstockct.gov")
+					(official id="ct-windham-woodstock-official-1" name="Chandler L. Paquette" title="First Selectman" phone="(860) 928-0208" email address="firstselectman@woodstockct.gov" status="sample")
 				districts
 					(district id="ct-windham-woodstock-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1424,7 +1424,7 @@ civic
 			bantam borough
 				(municipality place id="ct-misc-municipality-1" name="Bantam Borough" population="12345" status="sample"
 				officials
-					(official id="ct-misc-bantam borough-official-1" name="Richard Sheldon" title="Warden" phone="(860)459-4262" email address="bantamborough@gmail.com")
+					(official id="ct-misc-bantam borough-official-1" name="Richard Sheldon" title="Warden" phone="(860)459-4262" email address="bantamborough@gmail.com" status="sample")
 				districts
 					(district id="ct-misc-bantam borough-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1432,7 +1432,7 @@ civic
 			danielson borough
 				(municipality place id="ct-misc-municipality-2" name="Danielson Borough" population="12345" status="sample"
 				officials
-					(official id="ct-misc-danielson borough-official-1" name="Heidi Clifford" title="President" phone="(860) 774-7577" email address="clifford.h@boroughofdanielson.org")
+					(official id="ct-misc-danielson borough-official-1" name="Heidi Clifford" title="President" phone="(860) 774-7577" email address="clifford.h@boroughofdanielson.org" status="sample")
 				districts
 					(district id="ct-misc-danielson borough-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1440,7 +1440,7 @@ civic
 			fenwick borough
 				(municipality place id="ct-misc-municipality-3" name="Fenwick Borough" population="12345" status="sample"
 				officials
-					(official id="ct-misc-fenwick borough-official-1" name="Newton Brainard" title="Warden" phone="(860) 388-3499" email address="warden@fenwicknews.com")
+					(official id="ct-misc-fenwick borough-official-1" name="Newton Brainard" title="Warden" phone="(860) 388-3499" email address="warden@fenwicknews.com" status="sample")
 				districts
 					(district id="ct-misc-fenwick borough-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1448,7 +1448,7 @@ civic
 			jewett city borough
 				(municipality place id="ct-misc-municipality-4" name="Jewett City Borough" population="12345" status="sample"
 				officials
-					(official id="ct-misc-jewett city borough-official-1" name="Laurie Sorder" title="Warden" phone="(860) 884-2703" email address="lsorder01@snet.net")
+					(official id="ct-misc-jewett city borough-official-1" name="Laurie Sorder" title="Warden" phone="(860) 884-2703" email address="lsorder01@snet.net" status="sample")
 				districts
 					(district id="ct-misc-jewett city borough-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1456,7 +1456,7 @@ civic
 			litchfield borough
 				(municipality place id="ct-misc-municipality-5" name="Litchfield Borough" population="12345" status="sample"
 				officials
-					(official id="ct-misc-litchfield borough-official-1" name="Gayle Carr" title="Acting Warden" phone="(860) 567-8866" email address="bol@Boroughoflitchfield.org")
+					(official id="ct-misc-litchfield borough-official-1" name="Gayle Carr" title="Acting Warden" phone="(860) 567-8866" email address="bol@Boroughoflitchfield.org" status="sample")
 				districts
 					(district id="ct-misc-litchfield borough-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1464,7 +1464,7 @@ civic
 			newtown borough
 				(municipality place id="ct-misc-municipality-6" name="Newtown Borough" population="12345" status="sample"
 				officials
-					(official id="ct-misc-newtown borough-official-1" name="Joseph Maher" title="Warden" phone="(203) 733-4430" email address="jaymaher1@yahoo.com")
+					(official id="ct-misc-newtown borough-official-1" name="Joseph Maher" title="Warden" phone="(203) 733-4430" email address="jaymaher1@yahoo.com" status="sample")
 				districts
 					(district id="ct-misc-newtown borough-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1472,7 +1472,7 @@ civic
 			stonington borough
 				(municipality place id="ct-misc-municipality-7" name="Stonington Borough" population="12345" status="sample"
 				officials
-					(official id="ct-misc-stonington borough-official-1" name="Michael Schefers" title="Warden" phone="(860) 535-1298" email address="boroughstonington@gmail.com")
+					(official id="ct-misc-stonington borough-official-1" name="Michael Schefers" title="Warden" phone="(860) 535-1298" email address="boroughstonington@gmail.com" status="sample")
 				districts
 					(district id="ct-misc-stonington borough-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections
@@ -1480,7 +1480,7 @@ civic
 			woodmont borough
 				(municipality place id="ct-misc-municipality-8" name="Woodmont Borough" population="12345" status="sample"
 				officials
-					(official id="ct-misc-woodmont borough-official-1" name="Edward Bonessi" title="Warden" phone="(203) 874-4430" email address="Warden@boroughofwoodmont.us")
+					(official id="ct-misc-woodmont borough-official-1" name="Edward Bonessi" title="Warden" phone="(203) 874-4430" email address="Warden@boroughofwoodmont.us" status="sample")
 				districts
 					(district id="ct-misc-woodmont borough-district-1" name="sample-district" title="Sample Council District" status="sample")
 				elections

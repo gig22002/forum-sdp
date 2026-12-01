@@ -57,7 +57,7 @@ def DataToPUGLine(header, _id, element):
     for x in element.keys(): #enumerate elements
         l += f"{x.lower()}=\"{element[x]}\" "
 
-    return l[:-1]+")" #finish formatting (replace extra space with paranthesis"
+    return l+"status=\"sample\")" #finish formatting (replace extra space with paranthesis"
 
 def ProcessJSON(_json, _map):
     with open("./connecticut.cells", "w") as f:
